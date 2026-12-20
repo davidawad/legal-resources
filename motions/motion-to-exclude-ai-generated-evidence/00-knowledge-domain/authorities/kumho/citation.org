@@ -1,0 +1,29 @@
+* toa:kumho
+:PROPERTIES:
+:ID: toa:kumho
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 2199c5c2c87d6fb06d84bbcc45463b57e3ceb650f7829986554383424dc3c419
+:KIND_: authority
+:CITE: Kumho Tire Co. v. Carmichael, 526 U.S. 137 (1999)
+:URL: https://www.law.cornell.edu/supremecourt/text/526/137
+:RETRIEVED_AT: 2026-12-19T21:49:22.748987-06:00
+:RAW_FILE: kumho.pdf
+:SHA256_: 0b895b1b232ff87cba7060c0a40fee231985eebba7ab21d7a6bfffc0804fd4a1
+:QUOTES: []
+:AUTHORITY_KEY: kumho
+:FIRST_PAGE: 137
+:NAME: Kumho Tire Co. v. Carmichael
+:FACTS: After a tire blew out and a vehicle overturned, killing one passenger and injuring others, the survivors sued the tire maker and distributor in diversity. They relied on the deposition testimony of a tire failure analyst whose manufacturing-defect opinion rested on visual and tactile inspection, and the District Court excluded it under Daubert. The Eleventh Circuit reversed, and the Supreme Court reversed that decision.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "The Daubert gatekeeping obligation under Rule 702 applies to all expert testimony, including engineering and other technical or specialized knowledge, not only scientific testimony, and the Daubert factors may be applied to such testimony."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

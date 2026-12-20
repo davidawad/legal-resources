@@ -1,0 +1,28 @@
+* toa:gates
+:PROPERTIES:
+:ID: toa:gates
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 571da3536b20a5811a3452aa74229301f8ccd905d0cdcf107d4a90170475eb0b
+:KIND_: authority
+:CITE: Illinois v. Gates, 462 U.S. 213 (1983)
+:URL: https://www.law.cornell.edu/supremecourt/text/462/213
+:RETRIEVED_AT: 2026-12-19T21:48:51.558153-06:00
+:RAW_FILE: gates.pdf
+:SHA256_: 852aaa55730b0d8cb0d33a416005ce54e1a6f56103cf2779c1f3314a21b4520e
+:QUOTES: []
+:AUTHORITY_KEY: case/462/u.s./213
+:FIRST_PAGE: 213
+:NAME: Illinois v. Gates
+:FACTS: An anonymous letter told the Bloomingdale, Illinois police that the Gateses were selling drugs and that the husband would drive to Florida to pick up a load. Police verified the couple's address and the husband's May 5 flight reservation to Florida, then obtained a search warrant from a state judge on the officer's affidavit. Officers found drugs in the Gateses' basement and car when the couple returned home.
+:END:
+#+begin_src json :field holdings
+[
+  "Under the totality-of-the-circumstances test, which replaces the rigid Aguilar-Spinelli two-pronged test, the issuing judge had a substantial basis for finding probable cause to search the home and car."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

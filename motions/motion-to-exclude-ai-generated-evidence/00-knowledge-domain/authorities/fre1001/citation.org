@@ -1,0 +1,22 @@
+* toa:fre1001
+:PROPERTIES:
+:ID: toa:fre1001
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 1b912537b4a55ae620360ae16df3bfcd426d0b852ed01531c883a198ef3c1602
+:KIND_: authority
+:CITE: Fed. R. Evid. 1001
+:URL: https://www.law.cornell.edu/rules/fre/rule_1001
+:RETRIEVED_AT: 2026-12-19T21:49:06.370050-06:00
+:RAW_FILE: fre1001.html
+:SHA256_: 71489ef03a09d775cbb94673e7a862aa717c43b6cd9e20df919acea9e6777230
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.fre/1001
+:WHAT_IT_IS: Fed. R. Evid. 1001 defines an original of a writing or recording, including a printout of electronically stored information.
+:OPERATIVE_TEXT: For electronically stored information, “original” means any printout — or other output readable by sight — if it accurately reflects the information.
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

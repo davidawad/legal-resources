@@ -1,0 +1,28 @@
+* toa:daubert
+:PROPERTIES:
+:ID: toa:daubert
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: d1c07902b26c19adebca0d4b598d1f0ac4b0173b2305d25ea71411c1c774377a
+:KIND_: authority
+:CITE: Daubert v. Merrell Dow Pharms., Inc., 509 U.S. 579 (1993)
+:URL: https://www.law.cornell.edu/supremecourt/text/509/579
+:RETRIEVED_AT: 2026-12-19T21:50:01.813942-06:00
+:RAW_FILE: daubert.pdf
+:SHA256_: 5681b033388cd035502d1a1e569036007a5cc009da57191d9fdfd1c9d27efab6
+:QUOTES: []
+:AUTHORITY_KEY: case/509/u.s./579
+:FIRST_PAGE: 579
+:NAME: Daubert v. Merrell Dow Pharmaceuticals, Inc.
+:FACTS: Plaintiffs alleged that the prescription drug Bendectin caused birth defects, and the defendant moved for summary judgment on the basis of expert testimony that the drug was not shown to cause birth defects under the Frye general-acceptance test. The district court and court of appeals held that the plaintiffs' expert evidence did not meet the general-acceptance standard and affirmed summary judgment. The Supreme Court granted certiorari to decide whether Frye survived the adoption of the Federal Rules of Evidence.
+:END:
+#+begin_src json :field holdings
+[
+  "Rule 702 and Rule 104(a) require the trial judge to act as a gatekeeper and assess whether expert scientific testimony rests on a reliable foundation and is relevant to the task at hand, and the Frye general-acceptance test was superseded by the Federal Rules of Evidence."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

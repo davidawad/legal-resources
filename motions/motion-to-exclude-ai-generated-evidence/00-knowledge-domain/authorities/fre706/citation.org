@@ -1,0 +1,22 @@
+* toa:fre706
+:PROPERTIES:
+:ID: toa:fre706
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 5dc6c53c1fe2df8ad20c49cef173798fd5f8bc1679d9888619fb8edfdb086817
+:KIND_: authority
+:CITE: Fed. R. Evid. 706
+:URL: https://www.law.cornell.edu/rules/fre/rule_706
+:RETRIEVED_AT: 2026-12-19T21:49:00.379625-06:00
+:RAW_FILE: fre706.html
+:SHA256_: 6c4a8b8c93ca8b7f0c8602de070777d2f87cbebdca9d18d3ddc11d819e4ed367
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.fre/706
+:WHAT_IT_IS: Fed. R. Evid. 706 authorizes the court to appoint its own expert witness, with compensation set by the court and allocated under subdivision (c).
+:OPERATIVE_TEXT: The court may appoint any expert that the parties agree on and any of its own choosing.
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

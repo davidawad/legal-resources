@@ -1,0 +1,22 @@
+* toa:amend6
+:PROPERTIES:
+:ID: toa:amend6
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 8cf47552133706adb20dd121456f7bb7f78f65eb753a274a6123ac08f805f6c4
+:KIND_: authority
+:CITE: U.S. Const. amend. VI
+:URL: https://www.law.cornell.edu/constitution/sixth_amendment
+:RETRIEVED_AT: 2026-12-19T21:51:44.275689-06:00
+:RAW_FILE: amend6.html
+:SHA256_: 54419d1c2d745840b52d313e7972ea90d0da378329b8f4203045477dbc2a79d6
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.const/amend/vi
+:WHAT_IT_IS: The Sixth Amendment text guaranteeing the accused the right to confront the witnesses against him.
+:OPERATIVE_TEXT: to be confronted with the witnesses against him
+:AUTHORITY_KIND: authority
+:END:
+** Holdings
+
+** Quotes

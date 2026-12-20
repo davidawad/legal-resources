@@ -1,0 +1,28 @@
+* toa:riley
+:PROPERTIES:
+:ID: toa:riley
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 6068aa63af25b930c89a304089b212425fff21ba8bdf6113ddbcc982da3a939a
+:KIND_: authority
+:CITE: Riley v. California, 573 U.S. 373 (2014)
+:URL: https://www.law.cornell.edu/supremecourt/text/13-132
+:RETRIEVED_AT: 2026-12-19T21:49:52.546727-06:00
+:RAW_FILE: riley.pdf
+:SHA256_: 3dc712ab2548a32b46c53524e596abe01513ef099580cf0d6f86bba821c62f16
+:QUOTES: []
+:AUTHORITY_KEY: case/573/u.s./373
+:FIRST_PAGE: 373
+:NAME: Riley v. California
+:FACTS: Police arrested David Riley for a traffic-related firearm offense and seized the smart phone in his pocket. Without a warrant, officers accessed the phone's digital contents, including photographs, videos, and contacts, and found evidence linking Riley to gang-related crimes. Riley challenged the warrantless search of the phone's digital data in the trial court.
+:END:
+#+begin_src json :field holdings
+[
+  "The police generally may not, without a warrant, search digital information on a cell phone seized from an individual who has been arrested, and the search-incident-to-arrest exception does not extend to that digital data."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

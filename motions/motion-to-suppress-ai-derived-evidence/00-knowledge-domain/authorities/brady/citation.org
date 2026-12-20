@@ -1,0 +1,28 @@
+* toa:brady
+:PROPERTIES:
+:ID: toa:brady
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 36431c6fd51898faa474e0ac394c3e771721d3be415dbb5037ad6be093386283
+:KIND_: authority
+:CITE: Brady v. Maryland, 373 U.S. 83 (1963)
+:URL: https://tile.loc.gov/storage-services/service/ll/usrep/usrep373/usrep373083/usrep373083.pdf
+:RETRIEVED_AT: 2026-12-19T21:50:48.009482-06:00
+:RAW_FILE: brady.pdf
+:SHA256_: 4cc3c33442752553aea5eff4e3f5483e755e8a5872306086b9aae3ad1135567f
+:QUOTES: []
+:AUTHORITY_KEY: case/373/u.s./83
+:FIRST_PAGE: 83
+:NAME: Brady v. Maryland
+:FACTS: Brady and a companion were tried separately in Maryland for first-degree murder. Brady admitted participating but said the companion did the killing, and before trial his counsel asked to examine the companion's extrajudicial statements. The prosecution withheld a statement in which the companion admitted the actual killing until after Brady's conviction was affirmed, and the Maryland Court of Appeals ordered a new trial on punishment only.
+:END:
+#+begin_src json :field holdings
+[
+  "Suppression by the prosecution of evidence favorable to an accused who has requested it violates due process where the evidence is material either to guilt or to punishment, irrespective of the good or bad faith of the prosecution."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

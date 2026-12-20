@@ -1,0 +1,22 @@
+* toa:fre702
+:PROPERTIES:
+:ID: toa:fre702
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 49830776bc7207367395ed5f6374116f0ddc472787c9124b3b6b678768d14f49
+:KIND_: authority
+:CITE: Fed. R. Evid. 702
+:URL: https://www.law.cornell.edu/rules/fre/rule_702
+:RETRIEVED_AT: 2026-12-19T21:48:57.227832-06:00
+:RAW_FILE: fre702.html
+:SHA256_: 87095728dd124e5248fdd7c7d534f0eaa450e63fd3422790aa37da695fbc1f2d
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.fre/702
+:WHAT_IT_IS: Fed. R. Evid. 702 requires the proponent of expert testimony to show, more likely than not, sufficient facts or data, reliable methods, and reliable application, as amended effective December 1, 2023.
+:OPERATIVE_TEXT: if the proponent demonstrates to the court that it is more likely than not that:
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

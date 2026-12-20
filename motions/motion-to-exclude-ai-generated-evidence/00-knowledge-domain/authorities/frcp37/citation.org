@@ -1,0 +1,22 @@
+* toa:frcp37
+:PROPERTIES:
+:ID: toa:frcp37
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: acd9b57051d29610d16a216225b6d0c054512f3270fc15c0572691cc65fabd6c
+:KIND_: authority
+:CITE: Fed. R. Civ. P. 37
+:URL: https://www.law.cornell.edu/rules/frcp/rule_37
+:RETRIEVED_AT: 2026-12-19T21:48:47.665015-06:00
+:RAW_FILE: frcp37.html
+:SHA256_: ab33cb0ba8d8affc2dd126ed67a6950f46b5af11d3662ed737282f754a0e428a
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.frcp/37
+:WHAT_IT_IS: Fed. R. Civ. P. 37 provides the sanctions for failing to make disclosures (37(c)(1)), disobeying discovery orders (37(b)), and failing to preserve ESI (37(e)).
+:OPERATIVE_TEXT: unless the failure was substantially justified or is harmless
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

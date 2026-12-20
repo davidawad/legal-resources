@@ -1,0 +1,28 @@
+* toa:belt
+:PROPERTIES:
+:ID: toa:belt
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 798c5aa7182c081e184b2ab9f8ba5986bb2c5a18a78d02191bb93b3662c7e9f0
+:KIND_: authority
+:CITE: United States v. Belt, 181 F.4th 931 (8th Cir. 2026)
+:URL: https://ecf.ca8.uscourts.gov/opndir/26/05/243265P.pdf
+:RETRIEVED_AT: 2026-12-19T21:49:46.674829-06:00
+:RAW_FILE: belt.pdf
+:SHA256_: 1c5e1d209417d90eb145f12076abb06bbf1a2a50de21c2712362193019eb6704
+:QUOTES: []
+:AUTHORITY_KEY: belt
+:NAME: United States v. Belt
+:FACTS: Bailey and Theodora Belt were convicted under the Major Crimes Act of assaulting and murdering a victim on the Cheyenne River Sioux reservation. At trial the government introduced surveillance footage, which Bailey challenged on authentication grounds, and Bailey also challenged a vulnerable-victim sentencing adjustment. The Eighth Circuit majority affirmed the admission of the footage over a dissent by Judge Kelly.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "Surveillance footage clears the low bar for authentication under Rule 901, after which the jury must ultimately decide whether the evidence is authentic."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

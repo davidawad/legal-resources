@@ -1,0 +1,28 @@
+* toa:bullcoming
+:PROPERTIES:
+:ID: toa:bullcoming
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: c41241e30c16bb230a6ff122b21e5892b24280d3e838aa44bfbc152e47a16273
+:KIND_: authority
+:CITE: Bullcoming v. New Mexico, 564 U.S. 647 (2011)
+:URL: https://tile.loc.gov/storage-services/service/ll/usrep/usrep564/usrep564647/usrep564647.pdf
+:RETRIEVED_AT: 2026-12-19T21:50:41.270470-06:00
+:RAW_FILE: bullcoming.pdf
+:SHA256_: a8b8fdb44ebf47dea81b98ab6884e8d715b68a1aa4e8fed1bebdc4f6cc9bf80b
+:QUOTES: []
+:AUTHORITY_KEY: case/564/u.s./647
+:FIRST_PAGE: 647
+:NAME: Bullcoming v. New Mexico
+:FACTS: Bullcoming was tried for aggravated driving while intoxicated on a forensic laboratory report certifying his blood-alcohol concentration. The analyst who signed and certified the report did not testify and was not shown to be unavailable; the State called a different analyst who had neither performed nor observed the test. The New Mexico Supreme Court affirmed the conviction.
+:END:
+#+begin_src json :field holdings
+[
+  "The Confrontation Clause does not permit a testimonial forensic report to be admitted through the in-court testimony of a scientist who did not sign the certification or perform or observe the test; surrogate testimony of that kind does not meet the constitutional requirement."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

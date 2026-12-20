@@ -1,0 +1,28 @@
+* toa:place
+:PROPERTIES:
+:ID: toa:place
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 97ad524e117f4e0d9ad9a43efe79e61c115f2bfcbd2943446c0a0cac3f307d72
+:KIND_: authority
+:CITE: United States v. Place, 462 U.S. 696 (1983)
+:URL: https://www.law.cornell.edu/supremecourt/text/462/696
+:RETRIEVED_AT: 2026-12-19T21:49:26.459862-06:00
+:RAW_FILE: place.pdf
+:SHA256_: eba7ad6ae5ebe969046fc5393d2ed36ff690c2ffffe5db5edf709081f1a2be17
+:QUOTES: []
+:AUTHORITY_KEY: case/462/u.s./696
+:FIRST_PAGE: 696
+:NAME: United States v. Place
+:FACTS: DEA agents at LaGuardia Airport suspected respondent Place of carrying cocaine in his luggage and seized his luggage to take it to a dog sniff. The detention lasted about 90 minutes, and the agents did not have probable cause to arrest him when they seized the bags. A trained narcotics dog alerted to the luggage, and agents then obtained a warrant and opened it, finding cocaine.
+:END:
+#+begin_src json :field holdings
+[
+  "The seizure of respondent's luggage for 90 minutes on reasonable suspicion, without probable cause, exceeded the bounds of a permissible investigative detention and violated the Fourth Amendment, so the evidence from the later search must be suppressed."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

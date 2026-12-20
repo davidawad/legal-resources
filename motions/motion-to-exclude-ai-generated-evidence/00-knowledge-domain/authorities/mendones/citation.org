@@ -1,0 +1,28 @@
+* toa:mendones
+:PROPERTIES:
+:ID: toa:mendones
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 1800b03a4308fce63238ca2966f2dc052b35f8e0d14542b453285a9bfbabc766
+:KIND_: authority
+:CITE: Mendones v. Cushman & Wakefield, Inc., No. 23CV028772 (Cal. Super. Ct. Alameda Cnty. Sept. 9, 2025)
+:URL: https://cdn.prod.website-files.com/601987a724bdae251872ed2c/68cd47f5360c1ccf4320d24c_Deepfake_Sanctions_Decision__1758266619.pdf
+:RETRIEVED_AT: 2026-12-19T21:49:34.743453-06:00
+:RAW_FILE: mendones.pdf
+:SHA256_: 3a806af679c0924ba03360676203c608b53fa04b52615f6ff2e1c8dfdec3b480
+:QUOTES: []
+:AUTHORITY_KEY: mendones
+:NAME: Mendones v. Cushman & Wakefield, Inc.
+:FACTS: Plaintiffs submitted exhibits with their summary judgment motion, and the court suspected several of them, including video purporting to capture a witness's speech and image, were altered or created by generative AI. After a tentative ruling and an order to show cause, plaintiffs did not appear at the September 9, 2025 hearing, and the court affirmed its tentative ruling. The court then issued a terminating sanction for intentionally submitting false evidence in connection with the motion.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "The court issued a terminating sanction against plaintiffs for intentionally submitting false GenAI exhibits (deepfakes) to the court in support of their summary judgment motion, finding the sanction proportional to the harm their misuse of the court's processes caused."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

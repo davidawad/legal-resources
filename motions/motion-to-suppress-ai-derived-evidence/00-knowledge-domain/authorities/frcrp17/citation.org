@@ -1,0 +1,22 @@
+* toa:frcrp17
+:PROPERTIES:
+:ID: toa:frcrp17
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: c2ec91587af0efbe4c0f99f3e79b3bc76d6fdd87aaf587f1d2ca152e09ee8765
+:KIND_: authority
+:CITE: Fed. R. Crim. P. 17
+:URL: https://www.law.cornell.edu/rules/frcrmp/rule_17
+:RETRIEVED_AT: 2026-12-19T21:51:57.116018-06:00
+:RAW_FILE: frcrp17.html
+:SHA256_: d292ac0b1083cddb39faf9715006264289582500f88dc2eff9aee4318573448d
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.frcrmp/17
+:WHAT_IT_IS: Federal Rule of Criminal Procedure 17(c) governing subpoenas for production of documents and objects.
+:OPERATIVE_TEXT: A subpoena may order the witness to produce any books, papers, documents, data, or other objects the subpoena designates.
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

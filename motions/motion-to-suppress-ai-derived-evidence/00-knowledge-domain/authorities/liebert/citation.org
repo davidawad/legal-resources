@@ -1,0 +1,28 @@
+* toa:liebert
+:PROPERTIES:
+:ID: toa:liebert
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: e42f7b5995912c666aff2edd284ef72cb41da42eafc50468e8b38e42f1c3b3cf
+:KIND_: authority
+:CITE: United States v. Liebert, 519 F.2d 542 (3d Cir. 1975)
+:URL: https://law.resource.org/pub/us/case/reporter/F2/519/519.F2d.542.74-2294.html
+:RETRIEVED_AT: 2026-12-19T22:16:38.829719-06:00
+:RAW_FILE: liebert.html
+:SHA256_: b170f18d53823f99f899bf776f69a6103301e5a7507c26898850ecc4f0ffb2c4
+:QUOTES: []
+:AUTHORITY_KEY: case/519/f.2d/542
+:NAME: United States v. Liebert
+:FACTS: Liebert was prosecuted for failing to file tax returns, and the government planned to prove non-filing with IRS computer printouts. To challenge the computer evidence, he sought discovery of IRS data-processing systems and lists of other non-filers. The district court ordered the lists produced and dismissed when the government refused, and the government appealed.
+:END:
+#+begin_src json :field holdings
+[
+  "A party seeking to impeach the reliability of computer evidence should have sufficient opportunity to ascertain by pretrial discovery whether both the machine and those who supply it with data input and information have performed their tasks accurately.",
+  "The court vacated the order compelling production of the non-filer lists because the defendant could test the computer's reliability through less intrusive alternatives that protected third parties' privacy."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

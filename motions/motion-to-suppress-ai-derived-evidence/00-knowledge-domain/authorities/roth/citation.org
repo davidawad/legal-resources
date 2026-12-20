@@ -1,0 +1,22 @@
+* toa:roth
+:PROPERTIES:
+:ID: toa:roth
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 617a607eb684488dae89db25ca4898cf99a0288e4561297a3beb50f3a45a6720
+:KIND_: authority
+:CITE: Andrea Roth, Machine Testimony, 126 Yale L.J. 1972 (2017)
+:URL: https://yalelawjournal.org/article/machine-testimony
+:RETRIEVED_AT: 2026-12-19T21:52:19.814038-06:00
+:RAW_FILE: roth.html
+:SHA256_: 89aad2c9126059eb83eb51365186d69d2d5265e2209c4b2706f96dba8622259a
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: journal/126/yalel.j./1972
+:WHAT_IT_IS: Law review article by Andrea Roth on how machine sources convey information and the Confrontation Clause.
+:OPERATIVE_TEXT: And it explains why machine sources can be “witnesses” under the Sixth Amendment, refocusing the right of confrontation on meaningful impeachment.
+:AUTHORITY_KIND: secondary
+:END:
+** Holdings
+
+** Quotes

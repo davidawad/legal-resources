@@ -1,0 +1,22 @@
+* toa:fre1004
+:PROPERTIES:
+:ID: toa:fre1004
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: f686f77c06e17585ddfcab5dd6a6232aa98f8070d57ec1266f2f20a36bd9bc48
+:KIND_: authority
+:CITE: Fed. R. Evid. 1004
+:URL: https://www.law.cornell.edu/rules/fre/rule_1004
+:RETRIEVED_AT: 2026-12-19T21:49:15.630023-06:00
+:RAW_FILE: fre1004.html
+:SHA256_: 828c256ae186921eb4649e2de643e9d023c2ca02da2a940882d8900e59aac873
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.fre/1004
+:WHAT_IT_IS: Fed. R. Evid. 1004 permits other evidence of content when the originals are lost or destroyed, unless the proponent acted in bad faith.
+:OPERATIVE_TEXT: all the originals are lost or destroyed, and not by the proponent acting in bad faith
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

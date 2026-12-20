@@ -1,0 +1,29 @@
+* toa:daubert
+:PROPERTIES:
+:ID: toa:daubert
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 3bc8ba92e26bddf35cffcb30998a9863cea1040dd382a4397d8db808fc92a58b
+:KIND_: authority
+:CITE: Daubert v. Merrell Dow Pharms., Inc., 509 U.S. 579 (1993)
+:URL: https://www.law.cornell.edu/supremecourt/text/509/579
+:RETRIEVED_AT: 2026-12-19T21:49:02.608670-06:00
+:RAW_FILE: daubert.pdf
+:SHA256_: 5681b033388cd035502d1a1e569036007a5cc009da57191d9fdfd1c9d27efab6
+:QUOTES: []
+:AUTHORITY_KEY: daubert
+:FIRST_PAGE: 579
+:NAME: Daubert v. Merrell Dow Pharmaceuticals, Inc.
+:FACTS: Two minor children and their parents sued Merrell Dow, alleging that the mothers' prenatal ingestion of Bendectin caused birth defects. The District Court granted summary judgment after excluding plaintiffs' expert testimony under the Frye general-acceptance test, and the Ninth Circuit affirmed. The Supreme Court held that the Federal Rules of Evidence, not Frye, govern admissibility of expert scientific testimony.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "Rule 702, not the Frye general-acceptance test, provides the standard for admitting expert scientific testimony, and the trial judge must assess under Rule 104(a) whether the testimony rests on a reliable foundation and is relevant to the task at hand."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

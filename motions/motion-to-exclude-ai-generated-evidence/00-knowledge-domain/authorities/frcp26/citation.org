@@ -1,0 +1,22 @@
+* toa:frcp26
+:PROPERTIES:
+:ID: toa:frcp26
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 1c5aab753de1abe40c1054e09f722b970b8a1452eba8f1512786677cee2ca191
+:KIND_: authority
+:CITE: Fed. R. Civ. P. 26
+:URL: https://www.law.cornell.edu/rules/frcp/rule_26
+:RETRIEVED_AT: 2026-12-19T21:48:41.432689-06:00
+:RAW_FILE: frcp26.html
+:SHA256_: 589a12e473a7b17945707c882551a9bf7ca65394d0b5f474cb11f2e6ec90e3bc
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.frcp/26
+:WHAT_IT_IS: Fed. R. Civ. P. 26 sets the scope of discovery (26(b)(1)) and the contents of a retained expert's written report (26(a)(2)(B)).
+:OPERATIVE_TEXT: the facts or data considered by the witness in forming them
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

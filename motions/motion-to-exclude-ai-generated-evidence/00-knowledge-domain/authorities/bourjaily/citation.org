@@ -1,0 +1,29 @@
+* toa:bourjaily
+:PROPERTIES:
+:ID: toa:bourjaily
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: d8e2f761e7c8e69b298a61fe17c927c7c689a58fff9bbbd30a30f3868e3eef86
+:KIND_: authority
+:CITE: Bourjaily v. United States, 483 U.S. 171 (1987)
+:URL: https://www.law.cornell.edu/supremecourt/text/483/171
+:RETRIEVED_AT: 2026-12-19T21:48:53.949693-06:00
+:RAW_FILE: bourjaily.pdf
+:SHA256_: c954d48fe9b2d54f848cd8461aa75a4042a0886d564f0015ea82702af8e70724
+:QUOTES: []
+:AUTHORITY_KEY: bourjaily
+:FIRST_PAGE: 171
+:NAME: Bourjaily v. United States
+:FACTS: Lonardo, a coconspirator, made recorded phone statements to an FBI informant arranging a cocaine sale and referring to a gentleman friend (petitioner) who had questions. After the parking-lot transfer, the FBI arrested Lonardo and petitioner, and petitioner was convicted of conspiracy and drug charges. The District Court admitted Lonardo's statements under Federal Rule of Evidence 801(d)(2)(E) after finding the conspiracy by a preponderance of the evidence, and the Court of Appeals affirmed.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "Under Rule 104(a), the preliminary facts for Rule 801(d)(2)(E) (existence of a conspiracy and the nonoffering party's involvement) must be proved by a preponderance of the evidence, and the court may consider the hearsay statements themselves in deciding them; the bootstrapping rule does not apply."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

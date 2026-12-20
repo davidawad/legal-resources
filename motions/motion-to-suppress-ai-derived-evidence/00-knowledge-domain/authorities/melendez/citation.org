@@ -1,0 +1,28 @@
+* toa:melendez
+:PROPERTIES:
+:ID: toa:melendez
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 4bc4cea5ad073d358caf8fd18e84d8060a442687493bc46213722bbb5d6e4311
+:KIND_: authority
+:CITE: Melendez-Diaz v. Massachusetts, 557 U.S. 305 (2009)
+:URL: https://tile.loc.gov/storage-services/service/ll/usrep/usrep557/usrep557305/usrep557305.pdf
+:RETRIEVED_AT: 2026-12-19T21:50:24.557482-06:00
+:RAW_FILE: melendez.pdf
+:SHA256_: f15e32662c21700ab7b0ccb18e321a3c2754fbf43faefb169527b386aa659fbb
+:QUOTES: []
+:AUTHORITY_KEY: case/557/u.s./305
+:FIRST_PAGE: 305
+:NAME: Melendez-Diaz v. Massachusetts
+:FACTS: At a Massachusetts state drug trial, prosecutors introduced notarized certificates of state laboratory analysts stating that the seized substance was cocaine of a stated weight, as prima facie evidence under state law. The defendant objected that the Sixth Amendment required the analysts to testify in person. The trial court admitted the certificates, the defendant was convicted, and the Massachusetts Appeals Court affirmed.
+:END:
+#+begin_src json :field holdings
+[
+  "Sworn certificates of forensic lab analysis, created solely to serve as prima facie evidence in a criminal prosecution, are testimonial, so admitting them without live testimony from the analysts violates the Sixth Amendment Confrontation Clause."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

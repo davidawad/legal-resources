@@ -1,0 +1,27 @@
+* toa:budziak
+:PROPERTIES:
+:ID: toa:budziak
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 5f9dbf12bcf76c9518fb875fae64e4e50c96cc89c1303715cca188cff2f4979a
+:KIND_: authority
+:CITE: United States v. Budziak, 697 F.3d 1105 (9th Cir. 2012)
+:URL: https://cdn.ca9.uscourts.gov/datastore/opinions/2012/10/05/11-10223.pdf
+:RETRIEVED_AT: 2026-12-19T21:51:09.524102-06:00
+:RAW_FILE: budziak.pdf
+:SHA256_: 77900b9c0898e2e280217c5691a56f16841ed7e42b336e70f816476c11740be4
+:QUOTES: []
+:AUTHORITY_KEY: case/697/f.3d/1105
+:NAME: United States v. Budziak
+:FACTS: Budziak was convicted of distributing child pornography through a peer-to-peer file-sharing program. An FBI investigation used EP2P investigative software to identify his shared files, and Budziak sought discovery about that software. The district court denied the discovery request.
+:END:
+#+begin_src json :field holdings
+[
+  "The district court abused its discretion in denying defendant discovery on the FBI's EP2P software, because criminal defendants should not have to rely solely on the government's word that further discovery is unnecessary where the charge depends on computer software functioning as the government says; the judgment was vacated and remanded."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

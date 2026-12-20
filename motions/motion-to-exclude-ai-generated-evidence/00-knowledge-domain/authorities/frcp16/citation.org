@@ -1,0 +1,22 @@
+* toa:frcp16
+:PROPERTIES:
+:ID: toa:frcp16
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: f236fb9b083694229f1143f5cf06cab8474f045cd65c3f05c9002570fe4fd63a
+:KIND_: authority
+:CITE: Fed. R. Civ. P. 16
+:URL: https://www.law.cornell.edu/rules/frcp/rule_16
+:RETRIEVED_AT: 2026-12-19T21:48:38.250852-06:00
+:RAW_FILE: frcp16.html
+:SHA256_: f922946cdb92ba67f526dec30fe0aaa6e559bed439d5697b3d3ef3d16a9c41de
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.frcp/16
+:WHAT_IT_IS: Fed. R. Civ. P. 16 governs pretrial conferences and scheduling orders; subdivision (c)(2)(C) lets the court rule in advance on the admissibility of evidence.
+:OPERATIVE_TEXT: obtaining admissions and stipulations about facts and documents to avoid unnecessary proof, and ruling in advance on the admissibility of evidence
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

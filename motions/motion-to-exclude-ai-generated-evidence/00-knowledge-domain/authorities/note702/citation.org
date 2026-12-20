@@ -1,0 +1,22 @@
+* toa:note702
+:PROPERTIES:
+:ID: toa:note702
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: eb1f86b20f76229d08f49222031a05e9f82d5f5457d809d50b21a05558643d8c
+:KIND_: authority
+:CITE: Fed. R. Evid. 702 advisory committee's note to 2023 amendment
+:URL: https://www.law.cornell.edu/rules/fre/rule_702
+:RETRIEVED_AT: 2026-12-19T21:49:25.059701-06:00
+:RAW_FILE: note702.html
+:SHA256_: 87095728dd124e5248fdd7c7d534f0eaa450e63fd3422790aa37da695fbc1f2d
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.fre/702
+:WHAT_IT_IS: Advisory committee's note to the 2023 amendment of Fed. R. Evid. 702, stating that sufficiency-of-basis rulings treating those questions as weight are incorrect.
+:OPERATIVE_TEXT: many courts have held that the critical questions of the sufficiency of an expert’s basis, and the application of the expert’s methodology, are questions of weight and not admissibility. These rulings are an incorrect application of Rules 702 and 104(a).
+:AUTHORITY_KIND: authority
+:END:
+** Holdings
+
+** Quotes

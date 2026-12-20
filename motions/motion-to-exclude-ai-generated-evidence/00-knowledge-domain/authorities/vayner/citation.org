@@ -1,0 +1,28 @@
+* toa:vayner
+:PROPERTIES:
+:ID: toa:vayner
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 819b58e88f63b608446974fcb120a6106ebe4d9eb27a3089a5e9a372d5d17fa6
+:KIND_: authority
+:CITE: United States v. Vayner, 769 F.3d 125 (2d Cir. 2014)
+:URL: https://cases.justia.com/federal/appellate-courts/ca2/13-803/13-803-2014-10-03.pdf
+:RETRIEVED_AT: 2026-12-19T21:49:52.782459-06:00
+:RAW_FILE: vayner.pdf
+:SHA256_: ba45f57dea616279adafd6c910fd3a6d9d9ecdfa68b6cd60200986b49cfd49b7
+:QUOTES: []
+:AUTHORITY_KEY: vayner
+:NAME: United States v. Vayner
+:FACTS: Aliaksandr Zhyltsou was convicted of unlawfully transferring a false identification document. Over his objection that it was not properly authenticated under Rule 901, the district court admitted a printout of a Russian social networking profile page that the government told the jury he created. The Second Circuit held the government's evidence insufficient to show the page was what the government claimed and vacated the conviction for a new trial.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "A proponent must offer sufficient proof that a reasonable juror could find in favor of authenticity or identification, and the government's showing that Zhyltsou created the social media page did not meet that threshold, so its admission was an abuse of discretion."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

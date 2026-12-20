@@ -1,0 +1,28 @@
+* toa:white
+:PROPERTIES:
+:ID: toa:white
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: ee7438f3a4432b854e0ed25e912387e4f3c17749f1c24424f6b604ae60f95f76
+:KIND_: authority
+:CITE: Alabama v. White, 496 U.S. 325 (1990)
+:URL: https://www.law.cornell.edu/supremecourt/text/496/325
+:RETRIEVED_AT: 2026-12-19T21:49:01.531400-06:00
+:RAW_FILE: white.pdf
+:SHA256_: 31fd1f7d87104012c7c029c0ced64cc4f9e3a78156e88c08449bef04d9d6fa5d
+:QUOTES: []
+:AUTHORITY_KEY: case/496/u.s./325
+:FIRST_PAGE: 325
+:NAME: Alabama v. White
+:FACTS: An anonymous caller told police that a woman would leave a named apartment building at a set time, get into a particular car, and drive to a specified motel carrying cocaine. Police watched the building, saw a woman leave and enter the described car, and followed it along the predicted route. Officers stopped the car and a consensual search found marijuana and cocaine.
+:END:
+#+begin_src json :field holdings
+[
+  "The anonymous tip, as corroborated by independent police work, showed sufficient indicia of reliability to give the officers reasonable suspicion to make an investigatory stop."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

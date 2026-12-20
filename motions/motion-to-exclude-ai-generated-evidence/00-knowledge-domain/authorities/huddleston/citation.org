@@ -1,0 +1,29 @@
+* toa:huddleston
+:PROPERTIES:
+:ID: toa:huddleston
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 01052e437d97d2be99e7f23dc709e6ed57ae5bdcc56adcc52063c7666c2a81df
+:KIND_: authority
+:CITE: Huddleston v. United States, 485 U.S. 681 (1988)
+:URL: https://www.law.cornell.edu/supremecourt/text/485/681
+:RETRIEVED_AT: 2026-12-19T21:49:13.908913-06:00
+:RAW_FILE: huddleston.pdf
+:SHA256_: fd23e0d5beddb7bc0e5e6aaa6144d463103f4ae82097355afae544a650876d59
+:QUOTES: []
+:AUTHORITY_KEY: huddleston
+:FIRST_PAGE: 681
+:NAME: Huddleston v. United States
+:FACTS: Petitioner was charged with knowingly possessing and selling stolen videocassette tapes. At trial, the District Court admitted under Rule 404(b) evidence of his involvement in sales of other allegedly stolen televisions and appliances from the same suspicious source, to show knowledge that the tapes were stolen. The jury convicted him on the possession count, and the Court of Appeals affirmed; the Supreme Court affirmed.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "The trial court need not make a preliminary finding by a preponderance of the evidence that the other act occurred before submitting Rule 404(b) similar-act evidence; such evidence should be admitted if there is sufficient evidence to support a finding by the jury that the defendant committed the similar act."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

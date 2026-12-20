@@ -1,0 +1,28 @@
+* toa:kumho
+:PROPERTIES:
+:ID: toa:kumho
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 339240f5a1102c1c2489c4938541cbbc12ec98058a5d2a8828158bf232986fc1
+:KIND_: authority
+:CITE: Kumho Tire Co. v. Carmichael, 526 U.S. 137 (1999)
+:URL: https://www.law.cornell.edu/supremecourt/text/526/137
+:RETRIEVED_AT: 2026-12-19T21:50:05.002926-06:00
+:RAW_FILE: kumho.pdf
+:SHA256_: 0b895b1b232ff87cba7060c0a40fee231985eebba7ab21d7a6bfffc0804fd4a1
+:QUOTES: []
+:AUTHORITY_KEY: case/526/u.s./137
+:FIRST_PAGE: 137
+:NAME: Kumho Tire Co. v. Carmichael
+:FACTS: A tire on a minivan failed, and the plaintiffs sued the tire manufacturer over the resulting injuries. The plaintiffs' expert, a tire engineer, opined that a manufacturing or design defect caused the failure, but the district court excluded his testimony under Daubert because the methodology did not meet scientific standards. The court of appeals reversed, holding that Daubert's gatekeeping rule applied only to scientific testimony.
+:END:
+#+begin_src json :field holdings
+[
+  "The Daubert gatekeeping obligation applies to all expert testimony, including testimony based on technical and other specialized knowledge, and the trial judge may consider factors such as testing, error rate, and general acceptance, as the case requires."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

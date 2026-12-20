@@ -1,0 +1,28 @@
+* toa:crawford
+:PROPERTIES:
+:ID: toa:crawford
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 37fc7f6cb74dec7e85d7127d765ddadebc2af4da4053520a5cfed409b0b141d3
+:KIND_: authority
+:CITE: Crawford v. Washington, 541 U.S. 36 (2004)
+:URL: https://www.law.cornell.edu/supremecourt/text/541/36
+:RETRIEVED_AT: 2026-12-19T21:50:11.886721-06:00
+:RAW_FILE: crawford.pdf
+:SHA256_: 83f8b0edef446d2039b34e993dc0ab8ef5fe9d05f90bd9ea934c5b9eb52b0df4
+:QUOTES: []
+:AUTHORITY_KEY: case/541/u.s./36
+:FIRST_PAGE: 36
+:NAME: Crawford v. Washington
+:FACTS: Michael Crawford stabbed a man who allegedly tried to rape his wife, Sylvia. Under Washington's marital privilege, Sylvia did not testify at trial, but the State played a tape-recorded statement she had given to police during a custodial interrogation, in which she described the incident and cast doubt on her husband's claim of self-defense. The trial court admitted the statement as reliable because it bore sufficient indicia of reliability.
+:END:
+#+begin_src json :field holdings
+[
+  "The Sixth Amendment's Confrontation Clause bars admission of testimonial hearsay statements of a witness who does not testify at trial unless the witness is unavailable and the defendant had a prior opportunity for cross-examination."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

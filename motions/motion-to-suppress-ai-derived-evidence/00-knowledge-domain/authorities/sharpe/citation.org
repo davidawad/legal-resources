@@ -1,0 +1,28 @@
+* toa:sharpe
+:PROPERTIES:
+:ID: toa:sharpe
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 733f66db6095ae3890bf93e85bfb393ae53adc686cfc0dd513b25b5d533bab81
+:KIND_: authority
+:CITE: United States v. Sharpe, 470 U.S. 675 (1985)
+:URL: https://www.law.cornell.edu/supremecourt/text/470/675
+:RETRIEVED_AT: 2026-12-19T21:49:29.863570-06:00
+:RAW_FILE: sharpe.pdf
+:SHA256_: 0d9b6808c68489c34a830bcd83394adb84bd9bf9acb668b7989a7753dd26a655
+:QUOTES: []
+:AUTHORITY_KEY: case/470/u.s./675
+:FIRST_PAGE: 675
+:NAME: United States v. Sharpe
+:FACTS: A DEA agent followed an overloaded pickup truck driven by Savage and a Pontiac driven by Sharpe, traveling in tandem on a South Carolina highway, and radioed for a state officer to stop them. The state officer stopped the truck, held Savage for approximately 20 minutes until the DEA agent arrived, and then confirmed the suspicion that the truck was overloaded. Marijuana was found in the truck.
+:END:
+#+begin_src json :field holdings
+[
+  "An investigative detention of about 20 minutes based on reasonable suspicion was reasonable under the Fourth Amendment where the officers diligently pursued a means of investigation likely to confirm or dispel their suspicions quickly."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

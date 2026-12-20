@@ -1,0 +1,29 @@
+* toa:joiner
+:PROPERTIES:
+:ID: toa:joiner
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 6e3c1262331c04703d5df03e22f771c825ba8bdbd3e6d3eac82dd424c787cefe
+:KIND_: authority
+:CITE: Gen. Elec. Co. v. Joiner, 522 U.S. 136 (1997)
+:URL: https://www.law.cornell.edu/supremecourt/text/522/136
+:RETRIEVED_AT: 2026-12-19T21:49:08.149120-06:00
+:RAW_FILE: joiner.pdf
+:SHA256_: 06f4e7042a7964736e7e3eae5697702bc18d17bafba217d23a699205bae33d48
+:QUOTES: []
+:AUTHORITY_KEY: joiner
+:FIRST_PAGE: 136
+:NAME: General Electric Co. v. Joiner
+:FACTS: Joiner, diagnosed with small-cell lung cancer, and his wife sued General Electric in Georgia state court, alleging that his workplace exposure to PCBs and related chemicals promoted the disease. The District Court excluded the plaintiffs' expert causation testimony, and the Eleventh Circuit reversed that exclusion. The Supreme Court reversed the Eleventh Circuit.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "Appellate review of a district court's decision to admit or exclude expert scientific evidence is for abuse of discretion, and a court may exclude expert opinion that is connected to existing data only by the ipse dixit of the expert."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

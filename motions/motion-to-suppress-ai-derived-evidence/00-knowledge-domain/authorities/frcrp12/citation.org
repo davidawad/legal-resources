@@ -1,0 +1,22 @@
+* toa:frcrp12
+:PROPERTIES:
+:ID: toa:frcrp12
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: d22b68218ea15735b5b4ea94234e5f8692bcc911b1e9d55369c09a03e363ab27
+:KIND_: authority
+:CITE: Fed. R. Crim. P. 12
+:URL: https://www.law.cornell.edu/rules/frcrmp/rule_12
+:RETRIEVED_AT: 2026-12-19T21:51:47.575878-06:00
+:RAW_FILE: frcrp12.html
+:SHA256_: d854ccebc4fa324f6bb2b311e7958a103629d8bb060d8aad55fbe3c69225b3f7
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.frcrmp/12
+:WHAT_IT_IS: Federal Rule of Criminal Procedure 12(b)(3) listing motions that must be made before trial, including suppression of evidence.
+:OPERATIVE_TEXT: (C) suppression of evidence;
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

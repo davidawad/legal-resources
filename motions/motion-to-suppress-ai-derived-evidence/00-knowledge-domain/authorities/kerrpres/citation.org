@@ -1,0 +1,15 @@
+* toa:kerrpres
+:PROPERTIES:
+:ID: toa:kerrpres
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 735c32f1a2489957df2e7ae415545508452fde6934430ee095c2c59b3d031fb8
+:KIND_: authority
+:CITE: Orin S. Kerr, The Fourth Amendment Limits of Internet Content Preservation, 65 St. Louis U. L.J. 753 (2021)
+:AUTHORITY_KEY: kerrpres
+:HOLDINGS: []
+:QUOTES: []
+:END:
+** Holdings
+
+** Quotes

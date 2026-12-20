@@ -1,0 +1,21 @@
+* toa:report2025
+:PROPERTIES:
+:ID: toa:report2025
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: c834551edd2c4734160aea94f018dad73b060e2150c253a9da12f6fc104bc8b9
+:KIND_: authority
+:CITE: Advisory Comm. on Evidence Rules, Report to the Standing Committee (Dec. 1, 2025)
+:URL: https://www.uscourts.gov/sites/default/files/document/2026-01_standing_committee_agenda_book_final.pdf
+:RETRIEVED_AT: 2026-12-19T21:49:28.425486-06:00
+:RAW_FILE: report2025.pdf
+:SHA256_: 43a04b4a9f8294fde090c42604d29614b9151d2819aa126410c7d8ba352d66a0
+:HOLDINGS: []
+:QUOTES: []
+:WHAT_IT_IS: Advisory Committee on Evidence Rules report to the Standing Committee (Dec. 1, 2025) on deepfakes and the proposed Rule 901(c), reproduced at page 286 of the January 2026 Standing Committee agenda book.
+:OPERATIVE_TEXT: this “sufficient to support a finding” standard may not be stringent enough to regulate deepfakes because they can be extremely hard to detect, and they can be generated easily and inexpensively by any member of the public.
+:AUTHORITY_KIND: secondary
+:END:
+** Holdings
+
+** Quotes

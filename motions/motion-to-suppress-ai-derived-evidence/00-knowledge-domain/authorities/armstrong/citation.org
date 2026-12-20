@@ -1,0 +1,28 @@
+* toa:armstrong
+:PROPERTIES:
+:ID: toa:armstrong
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 13e0d67650728199ca832815dddf5c9c46c3b14d288a65400125d2c229acd21b
+:KIND_: authority
+:CITE: United States v. Armstrong, 517 U.S. 456 (1996)
+:URL: https://tile.loc.gov/storage-services/service/ll/usrep/usrep517/usrep517456/usrep517456.pdf
+:RETRIEVED_AT: 2026-12-19T21:50:58.087406-06:00
+:RAW_FILE: armstrong.pdf
+:SHA256_: 772052412d3ef4ca144a0ccc31280b742c62fe79c6484bab8bece35c590cb60d
+:QUOTES: []
+:AUTHORITY_KEY: case/517/u.s./456
+:FIRST_PAGE: 456
+:NAME: United States v. Armstrong
+:FACTS: Respondents, charged with federal crack-cocaine offenses, moved for discovery or dismissal on the ground that they were selected for prosecution because they are black. The District Court ordered discovery over the Government's objection, and when the Government refused to comply it dismissed the case. The en banc Ninth Circuit affirmed.
+:END:
+#+begin_src json :field holdings
+[
+  "To obtain discovery on a selective-prosecution claim, a defendant must make a threshold showing that the Government declined to prosecute similarly situated suspects of other races; Federal Rule of Criminal Procedure 16 does not support broader discovery."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

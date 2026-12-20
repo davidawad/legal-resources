@@ -1,0 +1,28 @@
+* toa:lee
+:PROPERTIES:
+:ID: toa:lee
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 06faf88a4277e8ac6c3b03b060c420989d35ff23b2df465e15f3b68e394b0d8c
+:KIND_: authority
+:CITE: Lee v. City of Troy, 339 F.R.D. 346 (N.D.N.Y. 2021)
+:URL: https://cases.justia.com/federal/district-courts/new-york/nyndce/1:2019cv00473/119018/95/0.pdf
+:RETRIEVED_AT: 2026-12-19T21:49:25.763703-06:00
+:RAW_FILE: lee.pdf
+:SHA256_: 2fd2e267658e8f1624fbd4a5ffda0e40b98ff17fa182f59db04736f7154c97f8
+:QUOTES: []
+:AUTHORITY_KEY: lee
+:NAME: Lee v. City of Troy
+:FACTS: Plaintiff Lamont Lee sued the City of Troy and police officers over a store-surveillance video of an encounter, and the parties presented two competing versions of that video at trial. Defense counsel told the jury, without evidentiary support, that plaintiff's video was manufactured, and later asserted that plaintiff's counsel had added a knee strike to the footage. The court denied plaintiff's Rule 50(b) motion for judgment as a matter of law, granted his Rule 59 motion for a new trial, vacated the judgment and jury verdict, and set an evidentiary hearing on the credibility of the video versions.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "Defense counsel's unsupported attack on the authenticity of a crucial video caused substantial prejudice to the plaintiff, and that prejudice warranted a new trial under Rule 59."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

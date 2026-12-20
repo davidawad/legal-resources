@@ -1,0 +1,28 @@
+* toa:concord
+:PROPERTIES:
+:ID: toa:concord
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 3a0134d214a0cf57a72c41d11ff3988bc0ae20b967deaab7048b6907bf5a6064
+:KIND_: authority
+:CITE: Concord Music Grp., Inc. v. Anthropic PBC, No. 5:24-cv-03811-EKL, ECF No. 377 (N.D. Cal. May 23, 2025)
+:URL: https://storage.courtlistener.com/recap/gov.uscourts.cand.431519/gov.uscourts.cand.431519.377.0.pdf
+:RETRIEVED_AT: 2026-12-19T21:48:59.762082-06:00
+:RAW_FILE: concord.pdf
+:SHA256_: 4d0e04d16ddbeae09379d20c7ce411abeda6f8a8cc5c2c885b98fac2af611fdc
+:QUOTES: []
+:AUTHORITY_KEY: concord
+:NAME: Concord Music Grp., Inc. v. Anthropic PBC
+:FACTS: In this copyright action, the parties submitted joint discovery disputes, including a motion to compel publishers' prompts and outputs and disputes over a sampling protocol and confidentiality designations. At the May 13, 2025 hearing, plaintiffs asked the court to strike the declaration of defendant's expert, Ms. Chen, because one citation was an AI hallucination: an article that did not exist, attributed to authors who had never worked together. Defendant's counsel admitted that Claude.ai was used to format citations and generated the fictitious article title and authors.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "The court struck paragraph 9 of the expert declaration containing the fabricated AI-generated citation and held that the error undermined the overall credibility of the declaration, a factor in the court's conclusion."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

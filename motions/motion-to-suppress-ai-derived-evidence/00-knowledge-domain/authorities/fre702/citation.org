@@ -1,0 +1,22 @@
+* toa:fre702
+:PROPERTIES:
+:ID: toa:fre702
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 16a5ab03012b834c20738c90ac73a2781ecf0850128e7a0f27cfefcde1e9924b
+:KIND_: authority
+:CITE: Fed. R. Evid. 702
+:URL: https://www.law.cornell.edu/rules/fre/rule_702
+:RETRIEVED_AT: 2026-12-19T21:52:07.071468-06:00
+:RAW_FILE: fre702.html
+:SHA256_: 87095728dd124e5248fdd7c7d534f0eaa450e63fd3422790aa37da695fbc1f2d
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.fre/702
+:WHAT_IT_IS: Federal Rule of Evidence 702 governing admissibility of expert testimony based on specialized knowledge.
+:OPERATIVE_TEXT: (c) the testimony is the product of reliable principles and methods; and (d) the expert's opinion reflects a reliable application of the principles and methods to the facts of the case.
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

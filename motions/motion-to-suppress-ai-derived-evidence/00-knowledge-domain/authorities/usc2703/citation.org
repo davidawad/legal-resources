@@ -1,0 +1,22 @@
+* toa:usc2703
+:PROPERTIES:
+:ID: toa:usc2703
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: fbc350afe0e234f8693230428bde61879358d3c353cbddadf40a902b1543a6a9
+:KIND_: authority
+:CITE: 18 U.S.C. § 2703
+:URL: https://www.law.cornell.edu/uscode/text/18/2703
+:RETRIEVED_AT: 2026-12-19T21:51:31.853829-06:00
+:RAW_FILE: usc2703.html
+:SHA256_: c601acd68af5db362517c12ea337cd4c195c25c602aa01587476134b4a2187df
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.usc/18/2703
+:WHAT_IT_IS: Federal Stored Communications Act provision requiring a provider, on a governmental entity's request, to preserve records and other evidence pending a court order or other process.
+:OPERATIVE_TEXT: A provider of wire or electronic communication services or a remote computing service, upon the request of a governmental entity, shall take all necessary steps to preserve records and other evidence in its possession pending the issuance of a court order or other process.
+:AUTHORITY_KIND: statute
+:END:
+** Holdings
+
+** Quotes

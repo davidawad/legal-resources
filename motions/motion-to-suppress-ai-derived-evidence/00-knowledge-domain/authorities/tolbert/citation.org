@@ -1,0 +1,28 @@
+* toa:tolbert
+:PROPERTIES:
+:ID: toa:tolbert
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 4f8fc5b98e44fb48d0e6e1cae966b932fdd07ed6b27ba1b5836d46a83f109b90
+:KIND_: authority
+:CITE: State v. Tolbert, 2025-Ohio-4469 (Ohio Ct. App. 8th Dist. Sept. 25, 2025)
+:URL: https://www.supremecourt.ohio.gov/rod/docs/pdf/8/2025/2025-Ohio-4469.pdf
+:RETRIEVED_AT: 2026-12-19T21:51:14.606132-06:00
+:RAW_FILE: tolbert.pdf
+:SHA256_: a441c38b3fb19a7787f5227574599fab9e45155f1412c93f47e8b8f59ea59501
+:QUOTES: []
+:AUTHORITY_KEY: us.oh.webcite/2025/4469
+:NAME: State v. Tolbert
+:FACTS: A Cleveland detective's warrant affidavit to search an apartment relied in part on a facial-recognition lead from the Fusion Center and on the identification of the suspect in a homicide video. The trial court granted the defendant's motion to suppress. The State appealed, and the Eighth District reversed and remanded.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "Where a warrant affidavit may contain false or misleading statements, omissions, or significant undisclosed inferences about facial-recognition results, the trial court must first decide whether they were knowing or reckless and whether the remaining content establishes probable cause; a suppression order that makes no such findings is reversed and remanded."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

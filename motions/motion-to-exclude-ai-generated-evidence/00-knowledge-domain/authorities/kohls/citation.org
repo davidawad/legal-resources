@@ -1,0 +1,28 @@
+* toa:kohls
+:PROPERTIES:
+:ID: toa:kohls
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 30508316e5e9cefbf439196fecca53ff6a1d149054b339602b6fd74a621f52f4
+:KIND_: authority
+:CITE: Kohls v. Ellison, No. 24-cv-3754 (LMP/DLM), ECF No. 46 (D. Minn. Jan. 10, 2025)
+:URL: https://cases.justia.com/federal/district-courts/minnesota/mndce/0:2024cv03754/220348/46/0.pdf
+:RETRIEVED_AT: 2026-12-19T21:49:19.929563-06:00
+:RAW_FILE: kohls.pdf
+:SHA256_: a8e8cff235b766968b8dc8f112e3ecf29e6ee498cb18abd5811c6829fb0d9f70
+:QUOTES: []
+:AUTHORITY_KEY: kohls
+:NAME: Kohls v. Ellison
+:FACTS: Plaintiffs Christopher Kohls and Mary Franson challenged Minnesota's deepfake election statute on First Amendment grounds and moved to exclude expert declarations the Attorney General submitted in opposition to their preliminary-injunction motion. The Hancock declaration cited two non-existent academic articles and misattributed a third, errors that originated from the expert's use of GPT-4o to draft it, and the expert conceded them after plaintiffs moved to exclude. The court granted the motion as to the Hancock declaration, declined to consider that testimony, and denied leave to file an amended declaration, while denying the motion as to the West declaration.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "The court will not consider an expert declaration whose fake citations, generated with an AI tool, undermine the expert's competence and credibility, even though the court found no intent to cite fake sources, and the court denied the motion as to the other expert declaration because the factual basis of an opinion goes to weight unless the opinion is fundamentally unsupported."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

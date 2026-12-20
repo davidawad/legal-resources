@@ -1,0 +1,28 @@
+* toa:kyles
+:PROPERTIES:
+:ID: toa:kyles
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 0047a89dac29a1684e09fc5441f8ff99aba1f5813ff2eaae8f4ccd3c56adb3af
+:KIND_: authority
+:CITE: Kyles v. Whitley, 514 U.S. 419 (1995)
+:URL: https://tile.loc.gov/storage-services/service/ll/usrep/usrep514/usrep514419/usrep514419.pdf
+:RETRIEVED_AT: 2026-12-19T21:50:54.593198-06:00
+:RAW_FILE: kyles.pdf
+:SHA256_: ba239cefd52a0b34030771de3fd303d3d6ba4b23078d4f5794992c06482fd6f6
+:QUOTES: []
+:AUTHORITY_KEY: case/514/u.s./419
+:FIRST_PAGE: 419
+:NAME: Kyles v. Whitley
+:FACTS: Kyles was convicted of first-degree murder and sentenced to death in Louisiana. After state collateral review revealed that the State had never disclosed favorable evidence, including eyewitness statements, statements by an informant known as Beanie, and a computer printout of license numbers of cars at the scene, the state courts denied relief. The Fifth Circuit affirmed the denial of federal habeas relief.
+:END:
+#+begin_src json :field holdings
+[
+  "Materiality under Brady is judged by the cumulative effect of all suppressed favorable evidence, not item by item, and the prosecutor has a duty to learn of and disclose favorable evidence known to others acting on the government's behalf, including the police."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

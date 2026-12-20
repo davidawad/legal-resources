@@ -1,0 +1,22 @@
+* toa:fre403
+:PROPERTIES:
+:ID: toa:fre403
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 34a9b36d61ec50aea6300fbf4dd3167c8c9a1a00b234086af7d6e77aaa7b3e4c
+:KIND_: authority
+:CITE: Fed. R. Evid. 403
+:URL: https://www.law.cornell.edu/rules/fre/rule_403
+:RETRIEVED_AT: 2026-12-19T21:52:03.558071-06:00
+:RAW_FILE: fre403.html
+:SHA256_: 351f246e1d9fd4f3269befd2da4599a976ef3f3b20555d16217780ce7fc8d1fb
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.fre/403
+:WHAT_IT_IS: Federal Rule of Evidence 403 permitting exclusion of relevant evidence whose probative value is substantially outweighed by unfair prejudice or related dangers.
+:OPERATIVE_TEXT: The court may exclude relevant evidence if its probative value is substantially outweighed by a danger of one or more of the following: unfair prejudice, confusing the issues, misleading the jury, undue delay, wasting time, or needlessly presenting cumulative evidence.
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

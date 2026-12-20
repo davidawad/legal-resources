@@ -1,0 +1,22 @@
+* toa:amend4
+:PROPERTIES:
+:ID: toa:amend4
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 3840e53562ef0494514a30a491dc17a0d2ea0f0ba8815b4410ee4110ddebc429
+:KIND_: authority
+:CITE: U.S. Const. amend. IV
+:URL: https://www.law.cornell.edu/constitution/fourth_amendment
+:RETRIEVED_AT: 2026-12-19T21:51:36.099662-06:00
+:RAW_FILE: amend4.html
+:SHA256_: dccce8e6b6f09921ffbb215eff9b1f783a8683671439e3cb98e00b45525c36fd
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.const/amend/iv
+:WHAT_IT_IS: The Fourth Amendment text protecting against unreasonable searches and seizures and requiring probable cause for warrants.
+:OPERATIVE_TEXT: The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated, and no warrants shall issue, but upon probable cause, supported by oath or affirmation, and particularly describing the place to be searched, and the persons or things to be seized.
+:AUTHORITY_KIND: authority
+:END:
+** Holdings
+
+** Quotes

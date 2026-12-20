@@ -1,0 +1,15 @@
+* toa:puloka
+:PROPERTIES:
+:ID: toa:puloka
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 467eb69b093a08c3bdcb196523fdb78fa32307a4347ecb339e698bc1de7b7742
+:KIND_: authority
+:CITE: State v. Puloka, No. 21-1-04851-2 (Wash. Super. Ct. King Cnty. Mar. 29, 2024) (findings and conclusions on Frye hearing)
+:AUTHORITY_KEY: puloka
+:HOLDINGS: []
+:QUOTES: []
+:END:
+** Holdings
+
+** Quotes

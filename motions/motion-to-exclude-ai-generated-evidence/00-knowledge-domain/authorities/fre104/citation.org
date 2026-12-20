@@ -1,0 +1,22 @@
+* toa:fre104
+:PROPERTIES:
+:ID: toa:fre104
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: fcc70d415c2b10791235fde567f41c0e0b0441882c1ea2f408743ed8b1fc67b9
+:KIND_: authority
+:CITE: Fed. R. Evid. 104
+:URL: https://www.law.cornell.edu/rules/fre/rule_104
+:RETRIEVED_AT: 2026-12-19T21:48:50.832358-06:00
+:RAW_FILE: fre104.html
+:SHA256_: 31c0a5c3ac58e972e64cfa3f46f06520e2b18e1c6e19b7c49d9300e0d08e5aaa
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.fre/104
+:WHAT_IT_IS: Fed. R. Evid. 104 assigns preliminary questions to the court (104(a)) and conditional relevance to the jury under proof sufficient to support a finding (104(b)).
+:OPERATIVE_TEXT: When the relevance of evidence depends on whether a fact exists, proof must be introduced sufficient to support a finding that the fact does exist.
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

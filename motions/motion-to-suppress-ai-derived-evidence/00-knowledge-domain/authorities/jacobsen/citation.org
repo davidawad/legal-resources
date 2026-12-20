@@ -1,0 +1,28 @@
+* toa:jacobsen
+:PROPERTIES:
+:ID: toa:jacobsen
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 976ccc84efed126b7777a88b8a00d4e27ade3fc2abf9793a56fc97babd4cc383
+:KIND_: authority
+:CITE: United States v. Jacobsen, 466 U.S. 109 (1984)
+:URL: https://www.law.cornell.edu/supremecourt/text/466/109
+:RETRIEVED_AT: 2026-12-19T21:49:23.253833-06:00
+:RAW_FILE: jacobsen.pdf
+:SHA256_: ff36501b4405aeec76bfaba32acd356f8c443e12275723a20f36672a61bf1a19
+:QUOTES: []
+:AUTHORITY_KEY: case/466/u.s./109
+:FIRST_PAGE: 109
+:NAME: United States v. Jacobsen
+:FACTS: A Federal Express employee opened a damaged package and found a tube containing plastic bags of white powder inside a box, and the employees notified the Drug Enforcement Administration. A DEA agent reopened the package, removed the bags, and conducted a field test that identified the powder as cocaine. The Court addressed whether the agent's examination after private searchers had already opened the package was a Fourth Amendment search.
+:END:
+#+begin_src json :field holdings
+[
+  "The Fourth Amendment did not require the DEA agent to obtain a warrant before field-testing the white powder, because the private search had already frustrated any expectation of privacy in the package's contents and the test disclosed only whether the powder was contraband."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

@@ -1,0 +1,23 @@
+kd-text: sha256=54419d1c2d745840b52d313e7972ea90d0da378329b8f4203045477dbc2a79d6 original=amend6.html via=pandoc pages=1
+[[page 1]]
+Sixth Amendment
+
+The Sixth Amendment guarantees the rights of criminal defendants, including the right to a public trial without unnecessary delay, the right to a lawyer, the right to an impartial jury, and the right to know who your accusers are and the nature of the charges and evidence against you. It has been most visibly tested in a series of cases involving terrorism, but much more often figures in cases that involve (for example) jury selection or the protection of witnesses, including victims of sex crimes as well as witnesses in need of protection from retaliation.
+
+Learn more...
+
+Primary tabs
+
+Amendment VI
+
+In all criminal prosecutions, the accused shall enjoy the right to a speedy and public trial, by an impartial jury of the state and district wherein the crime shall have been committed, which district shall have been previously ascertained by law, and to be informed of the nature and cause of the accusation; to be confronted with the witnesses against him; to have compulsory process for obtaining witnesses in his favor, and to have the assistance of counsel for his defense.
+
+‹ Fifth Amendment up Seventh Amendment ›
+
+ U.S. Constitution Toolbox
+
+- Explanation of the Constitution - from the Congressional Research Service
+
+------------------------------------------------------------------------
+
+------------------------------------------------------------------------

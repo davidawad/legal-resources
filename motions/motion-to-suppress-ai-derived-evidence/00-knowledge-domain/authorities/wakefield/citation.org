@@ -1,0 +1,28 @@
+* toa:wakefield
+:PROPERTIES:
+:ID: toa:wakefield
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 2f3cbae826be337f6ade7c517aaab89857641fdd6967c4383de60130cc3772a4
+:KIND_: authority
+:CITE: People v. Wakefield, 38 N.Y.3d 367 (N.Y. 2022)
+:URL: https://case-law.vlex.com/vid/people-v-wakefield-3-917005038
+:RETRIEVED_AT: 2026-12-19T21:51:27.665754-06:00
+:RAW_FILE: wakefield.html
+:SHA256_: 8b8e793a2e95c47173217c8c0a122dcb6802ce335e5fefde535a2c4e763dfdda
+:QUOTES: []
+:AUTHORITY_KEY: case/38/n.y.3d/367
+:NAME: People v. Wakefield
+:FACTS: Wakefield was charged with murder, and the prosecution relied on TrueAllele, a probabilistic genotyping system, to interpret DNA mixture evidence. The defendant moved to preclude it or for a Frye hearing and sought the TrueAllele source code in discovery. The trial court ordered a Frye hearing, the People did not possess the source code, and the court denied discovery of the source code.
+:END:
+#+begin_src json :field holdings
+[
+  "The Frye hearing supported admissibility: TrueAllele's continuous probabilistic genotyping approach to the likelihood ratio was generally accepted in the relevant scientific community.",
+  "There was no error in denying discovery of the TrueAllele source code for the Frye hearing or for the defendant's Sixth Amendment right to confront the witness at trial."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

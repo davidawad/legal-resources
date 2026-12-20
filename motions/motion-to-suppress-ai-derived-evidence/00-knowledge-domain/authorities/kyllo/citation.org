@@ -1,0 +1,28 @@
+* toa:kyllo
+:PROPERTIES:
+:ID: toa:kyllo
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 16882290737e0345575e5bf9b045636f7dc36b0f7829174338e2c3998f20ada4
+:KIND_: authority
+:CITE: Kyllo v. United States, 533 U.S. 27 (2001)
+:URL: https://www.law.cornell.edu/supremecourt/text/533/27
+:RETRIEVED_AT: 2026-12-19T21:49:49.088944-06:00
+:RAW_FILE: kyllo.pdf
+:SHA256_: bcee25bbc7ec49b488f0f1577271e2d5dc4f25f79832c7814e5de3c800624d6a
+:QUOTES: []
+:AUTHORITY_KEY: case/533/u.s./27
+:FIRST_PAGE: 27
+:NAME: Kyllo v. United States
+:FACTS: Agents suspected Kyllo of growing marijuana indoors and used a thermal imager from the street to scan his home, detecting heat concentrated in the garage roof and wall consistent with high-intensity grow lamps. The agents used that thermal information, together with utility records and an informant's tip, to obtain a search warrant. The search of the home found marijuana plants and equipment for cultivation.
+:END:
+#+begin_src json :field holdings
+[
+  "Obtaining information about the interior of a home by using a sense-enhancing device not in general public use, which would otherwise have required physical intrusion, is a Fourth Amendment search and is presumptively unreasonable without a warrant."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

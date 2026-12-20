@@ -1,0 +1,28 @@
+* toa:rickmon
+:PROPERTIES:
+:ID: toa:rickmon
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: c2a1ed1dde7dd5d73693748a0eeedc71e3efa6018cb66027b15cf451fb27c1af
+:KIND_: authority
+:CITE: United States v. Rickmon, 952 F.3d 876 (7th Cir. 2020)
+:URL: https://law.justia.com/cases/federal/appellate-courts/ca7/19-2054/19-2054-2020-03-11.html
+:RETRIEVED_AT: 2026-12-19T21:51:01.511537-06:00
+:RAW_FILE: rickmon.pdf
+:SHA256_: 601d429b6b31c021e29310472e9c24e7a73f4f0508f0803897a912d0449333fa
+:QUOTES: []
+:AUTHORITY_KEY: case/952/f.3d/876
+:NAME: United States v. Rickmon
+:FACTS: Peoria police received ShotSpotter alerts of gunfire and an officer stopped a car leaving the area about 300 feet from a group of 15 to 20 people at a dead end. Rickmon, a passenger, said he had been shot in the leg, and a handgun was found under his seat in a consent search. He was charged with possession of a firearm by a felon, and the district court denied his motion to suppress.
+:END:
+#+begin_src json :field holdings
+[
+  "Under the totality of the circumstances, including the reliability of the police reports, the dangerousness of the crime, the temporal and physical proximity to the shots, light late-night traffic, and the officer's experience, the officer had reasonable suspicion to stop the vehicle.",
+  "The court wrote that it questions whether a single ShotSpotter alert, standing alone, would amount to reasonable suspicion."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

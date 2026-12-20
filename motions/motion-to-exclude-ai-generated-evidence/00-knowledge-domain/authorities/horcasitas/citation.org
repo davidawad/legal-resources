@@ -1,0 +1,28 @@
+* toa:horcasitas
+:PROPERTIES:
+:ID: toa:horcasitas
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 5af8a8575ad174a025a37543caa91db7981484234aa4d1f429daff4636a67699
+:KIND_: authority
+:CITE: State v. Horcasitas, No. 1 CA-CR 25-0191 (Ariz. Ct. App. Sept. 30, 2026)
+:URL: https://www.damiencharlotin.com/documents/3597/2026-1-ca-cr-25-0191.pdf
+:RETRIEVED_AT: 2026-12-19T21:49:43.737747-06:00
+:RAW_FILE: horcasitas.pdf
+:SHA256_: b2764efa278cb09e40e38895b95994554a13a613fa739b4234d0a4b45b678bef
+:QUOTES: []
+:AUTHORITY_KEY: horcasitas
+:NAME: State v. Horcasitas
+:FACTS: A jury convicted Gabriel Paul Horcasitas of manslaughter after he shot the victim in a road-rage confrontation and rejected his self-defense claim. At sentencing, the superior court heard and relied on an AI video rendering of the victim speaking to his family, the court, and the defendant, which the court characterized as genuine. The Arizona Court of Appeals affirmed the conviction and vacated the manslaughter sentence.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "Because the AI video rendering was not reliable, the sentencing court's reliance on it required vacating the manslaughter sentence and remanding for resentencing; presenting machine-generated words as the victim's own was error that no disclaimer could cure."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

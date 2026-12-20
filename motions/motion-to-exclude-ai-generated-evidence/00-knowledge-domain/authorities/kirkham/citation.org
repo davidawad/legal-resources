@@ -1,0 +1,28 @@
+* toa:kirkham
+:PROPERTIES:
+:ID: toa:kirkham
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 604e84634623341aafbd81d042ed1ed958e742412f3abf0226941bed8aadce33
+:KIND_: authority
+:CITE: Kirkham v. City of Bellingham, No. C24-1625-DGE-SKV, Dkt. 59 (W.D. Wash. Oct. 9, 2025)
+:URL: https://www.damiencharlotin.com/documents/2964/0_2.pdf
+:RETRIEVED_AT: 2026-12-19T21:49:17.028122-06:00
+:RAW_FILE: kirkham.pdf
+:SHA256_: c42147f1b90b4c3482d1a65b926f084a33f2e156ce8b861217ee6311c743b704
+:QUOTES: []
+:AUTHORITY_KEY: kirkham
+:NAME: Kirkham v. City of Bellingham
+:FACTS: Pro se plaintiff Richard Kirkham brought a 42 U.S.C. § 1983 action over his September 2023 arrest by Bellingham police, alleging that officers conspired to alter body-worn camera footage with AI to create deepfake video. He moved for an order of indigency and appointment of counsel and for appointment of a neutral expert under Federal Rule of Evidence 706. The Magistrate Judge denied both requests on October 9, 2025.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "Rule 706 does not provide for appointment of a neutral expert to assess a party's unsupported claim that evidence tampering has occurred, and the plaintiff's own assertions are not evidence sufficient to support that appointment."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

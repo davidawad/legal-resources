@@ -1,0 +1,27 @@
+* toa:smith2d
+:PROPERTIES:
+:ID: toa:smith2d
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 839e51da6da896592f972d16e8b557458fbaf4b6f24a772e92b3646141ca392a
+:KIND_: authority
+:CITE: United States v. Smith, 967 F.3d 198 (2d Cir. 2020)
+:URL: https://cases.justia.com/federal/appellate-courts/ca2/17-2446/17-2446-2020-07-28.pdf
+:RETRIEVED_AT: 2026-12-19T21:49:32.947489-06:00
+:RAW_FILE: smith2d.pdf
+:SHA256_: d36e435cf7e40cd193abc670bd8087120d68e15c6fb6045351ae7520cc2735a7
+:QUOTES: []
+:AUTHORITY_KEY: case/967/f.3d/198
+:NAME: United States v. Smith
+:FACTS: A state trooper glimpsed an image on the screen of Smith's tablet computer during a traffic stop that appeared to show child pornography, and officers seized the tablet. Officers did not apply for a search warrant for 31 days, and the later warrant search of the tablet revealed child pornography. Smith moved to suppress the evidence, and the district court denied the motion.
+:END:
+#+begin_src json :field holdings
+[
+  "The 31-day delay in seeking a warrant to search a seized tablet, absent extenuating circumstances, was unreasonable under the Fourth Amendment, but the exclusionary rule did not apply because the delay resulted from isolated negligence and not deliberate or reckless police conduct."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

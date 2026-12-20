@@ -1,0 +1,22 @@
+* toa:fre104
+:PROPERTIES:
+:ID: toa:fre104
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: c3c2e71dd693c175d819dcc8ec75dae426ea837d22bca321c50d1aa103e1aa3e
+:KIND_: authority
+:CITE: Fed. R. Evid. 104
+:URL: https://www.law.cornell.edu/rules/fre/rule_104
+:RETRIEVED_AT: 2026-12-19T21:52:00.257495-06:00
+:RAW_FILE: fre104.html
+:SHA256_: 31c0a5c3ac58e972e64cfa3f46f06520e2b18e1c6e19b7c49d9300e0d08e5aaa
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.fre/104
+:WHAT_IT_IS: Federal Rule of Evidence 104(a) assigning the court the decision on preliminary questions of admissibility.
+:OPERATIVE_TEXT: The court must decide any preliminary question about whether a witness is qualified, a privilege exists, or evidence is admissible. In so deciding, the court is not bound by evidence rules, except those on privilege.
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

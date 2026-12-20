@@ -1,0 +1,29 @@
+* toa:luce
+:PROPERTIES:
+:ID: toa:luce
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: e222e1f877a369eb4ab90cf576822bf4f9a67b7ce7574eaaf217563c57fe2c99
+:KIND_: authority
+:CITE: Luce v. United States, 469 U.S. 38 (1984)
+:URL: https://www.law.cornell.edu/supremecourt/text/469/38
+:RETRIEVED_AT: 2026-12-19T21:49:28.949134-06:00
+:RAW_FILE: luce.pdf
+:SHA256_: cc4edeec1165668311813e9d2a673c9aea55447a16275a83ff0b9e4998794585
+:QUOTES: []
+:AUTHORITY_KEY: luce
+:FIRST_PAGE: 38
+:NAME: Luce v. United States
+:FACTS: Petitioner moved in limine to bar the government from impeaching him with a prior state conviction if he testified, without committing to testify or proffering his testimony. The District Court denied the motion under Rule 609(a), and petitioner did not testify and was convicted of federal drug charges. The Supreme Court held the impeachment claim not reviewable on that record.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "To raise and preserve for review a claim of improper impeachment with a prior conviction, a defendant must testify, because without the testimony the reviewing court cannot weigh probative value against prejudice and any harm from an in limine ruling is speculative; in limine rulings rest on the district court's inherent authority to manage the course of trials."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

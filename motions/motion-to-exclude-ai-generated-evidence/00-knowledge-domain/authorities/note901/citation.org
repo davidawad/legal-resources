@@ -1,0 +1,22 @@
+* toa:note901
+:PROPERTIES:
+:ID: toa:note901
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 1464774d45a2114f56c2ba82a3388310a43e1416c7367de6cc916c245be08d2c
+:KIND_: authority
+:CITE: Fed. R. Evid. 901 advisory committee's note to 1972 proposed rules
+:URL: https://www.law.cornell.edu/rules/fre/rule_901
+:RETRIEVED_AT: 2026-12-19T21:49:21.900964-06:00
+:RAW_FILE: note901.html
+:SHA256_: e951a0944684eb217a76025f3d5a22496c7d50014da0af97fd3e1fb54ba68d45
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.fre/901
+:WHAT_IT_IS: Advisory committee's note to the 1972 proposed Fed. R. Evid. 901, explaining that authentication of conditionally relevant evidence falls under Rule 104(b).
+:OPERATIVE_TEXT: This requirement of showing authenticity or identity fails in the category of relevancy dependent upon fulfillment of a condition of fact and is governed by the procedure set forth in Rule 104(b).
+:AUTHORITY_KIND: authority
+:END:
+** Holdings
+
+** Quotes

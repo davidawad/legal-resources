@@ -1,0 +1,22 @@
+* toa:fre1002
+:PROPERTIES:
+:ID: toa:fre1002
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: b40493193e95bd09bd1014d078505090c51ddf47bff2a1579076ee33ae6820ef
+:KIND_: authority
+:CITE: Fed. R. Evid. 1002
+:URL: https://www.law.cornell.edu/rules/fre/rule_1002
+:RETRIEVED_AT: 2026-12-19T21:49:09.453681-06:00
+:RAW_FILE: fre1002.html
+:SHA256_: 3ec768df02968918656695aa81c9cd8ff834eacd7193874c2947f8a6001a5a28
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.fre/1002
+:WHAT_IT_IS: Fed. R. Evid. 1002 is the best-evidence rule: an original is required to prove content unless a rule or federal statute provides otherwise.
+:OPERATIVE_TEXT: An original writing, recording, or photograph is required in order to prove its content unless these rules or a federal statute provides otherwise.
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

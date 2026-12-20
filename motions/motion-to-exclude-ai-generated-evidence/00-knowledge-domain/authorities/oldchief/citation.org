@@ -1,0 +1,29 @@
+* toa:oldchief
+:PROPERTIES:
+:ID: toa:oldchief
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 36a5832a7746b75992b9ebf05dd127676ab9d23333850eebc5857f22aaffe7e4
+:KIND_: authority
+:CITE: Old Chief v. United States, 519 U.S. 172 (1997)
+:URL: https://www.law.cornell.edu/supremecourt/text/519/172
+:RETRIEVED_AT: 2026-12-19T21:49:37.599011-06:00
+:RAW_FILE: oldchief.pdf
+:SHA256_: 0fc091b8b1436270bad8cf34289070fa62a22df18874e06e7d162bd5e909b170
+:QUOTES: []
+:AUTHORITY_KEY: oldchief
+:FIRST_PAGE: 172
+:NAME: Old Chief v. United States
+:FACTS: Petitioner Old Chief was charged with possessing a firearm after a prior felony conviction under 18 U.S.C. § 922(g)(1) after a fracas involving a gunshot. He offered to stipulate to the prior-conviction element to keep the name and nature of the prior offense out of evidence, but the government refused and the District Court admitted the full judgment record. The jury convicted him, and the Supreme Court held the admission was an abuse of discretion under Rule 403.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "A district court abuses its discretion under Rule 403 if it spurns a defendant's offer to concede the prior-conviction element and admits the full judgment record over objection, when the name or nature of the prior offense risks a verdict tainted by improper considerations and the evidence's sole purpose is to prove that element."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

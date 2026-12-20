@@ -1,0 +1,27 @@
+* toa:chatrie
+:PROPERTIES:
+:ID: toa:chatrie
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 2f13e6522e21a0004e26f9512dfca53063b86e2f39c29d8a627adf70b9a3c82b
+:KIND_: authority
+:CITE: Chatrie v. United States, 609 U.S. ___, No. 25-112 (June 29, 2026)
+:URL: https://www.supremecourt.gov/opinions/25pdf/25-112_0am4.pdf
+:RETRIEVED_AT: 2026-12-19T21:49:58.693413-06:00
+:RAW_FILE: chatrie.pdf
+:SHA256_: ade96f51c1d595c8507224d6f1c4b76274cb32a0365b0027ae7a54df493d13aa
+:QUOTES: []
+:NAME: Chatrie v. United States
+:FACTS: Police investigating a credit union robbery obtained a geofence warrant directed to Google, which required Google to identify devices whose Location History data placed them within a set area near the credit union during a window around the robbery. Google produced anonymized location data in stages, and police used it to identify Chatrie as a suspect. Chatrie challenged the acquisition of his location data as an unconstitutional search.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "Police conducted a Fourth Amendment search when they acquired Chatrie's location data from Google, because an individual has a reasonable expectation of privacy in his cell-phone location information."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

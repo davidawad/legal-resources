@@ -1,0 +1,28 @@
+* toa:bourjaily
+:PROPERTIES:
+:ID: toa:bourjaily
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 9cf6b0c7fd5ff5a5aab24386450a6b296cc16df772c0ea9e3cb600f1c9c59cf9
+:KIND_: authority
+:CITE: Bourjaily v. United States, 483 U.S. 171 (1987)
+:URL: https://www.law.cornell.edu/supremecourt/text/483/171
+:RETRIEVED_AT: 2026-12-19T21:50:08.651866-06:00
+:RAW_FILE: bourjaily.pdf
+:SHA256_: c954d48fe9b2d54f848cd8461aa75a4042a0886d564f0015ea82702af8e70724
+:QUOTES: []
+:AUTHORITY_KEY: case/483/u.s./171
+:FIRST_PAGE: 171
+:NAME: Bourjaily v. United States
+:FACTS: Bourjaily was convicted of conspiracy to distribute cocaine. The government offered out-of-court statements made by Lonardo, a coconspirator, against Bourjaily under Federal Rule of Evidence 801(d)(2)(E), which excludes from hearsay a coconspirator's statement made during and in furtherance of the conspiracy. Bourjaily challenged the admission of those statements on the ground that the government had not proven the existence of the conspiracy and his participation in it.
+:END:
+#+begin_src json :field holdings
+[
+  "When the preliminary facts relevant to Rule 801(d)(2)(E), namely the existence of a conspiracy and the nonoffering party's involvement in it, are disputed, the offering party must prove them by a preponderance of the evidence, and the trial court may consider the hearsay statements themselves in making that determination."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

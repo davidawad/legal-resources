@@ -1,0 +1,28 @@
+* toa:navarette
+:PROPERTIES:
+:ID: toa:navarette
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 0f0b0274f84597c2daf03a56619a298ea66bb248321153e98e10a208fe36ca6d
+:KIND_: authority
+:CITE: Navarette v. California, 572 U.S. 393 (2014)
+:URL: https://www.law.cornell.edu/supremecourt/text/12-9490
+:RETRIEVED_AT: 2026-12-19T21:49:07.402872-06:00
+:RAW_FILE: navarette.pdf
+:SHA256_: d050d72b80d30319ee3a270844aff11fb236b9b053980f7c005ceb3b46ac72a7
+:QUOTES: []
+:AUTHORITY_KEY: case/572/u.s./393
+:FIRST_PAGE: 393
+:NAME: Navarette v. California
+:FACTS: An anonymous 911 caller reported that a specific pickup truck with a given license plate had run her off the road. A California Highway Patrol officer located the truck and stopped it, then smelled marijuana when a second officer approached. The stop led to the discovery of a large quantity of marijuana in the truck.
+:END:
+#+begin_src json :field holdings
+[
+  "Under the totality of the circumstances, an anonymous 911 report of a contemporaneous, specific, and reliable account of reckless driving gave the officer reasonable suspicion to justify the traffic stop."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

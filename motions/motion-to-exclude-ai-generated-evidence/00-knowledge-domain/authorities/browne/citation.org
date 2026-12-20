@@ -1,0 +1,28 @@
+* toa:browne
+:PROPERTIES:
+:ID: toa:browne
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 9aaaf64cb14112484f45a93b8765a6d5e84751d0306b6bed80bd856433a8f0e7
+:KIND_: authority
+:CITE: United States v. Browne, 834 F.3d 403 (3d Cir. 2016)
+:URL: https://www2.ca3.uscourts.gov/opinarch/141798p.pdf
+:RETRIEVED_AT: 2026-12-19T21:49:49.711005-06:00
+:RAW_FILE: browne.pdf
+:SHA256_: 9ab6bb957fcd44010c43c7584f405b01fee3b8843f4d70877804090ad6ebf49c
+:QUOTES: []
+:AUTHORITY_KEY: browne
+:NAME: United States v. Browne
+:FACTS: Tony Browne was convicted of child pornography and sexual offenses with minors by a jury after a two-day trial, and the conviction rested in part on Facebook chat records that the government offered as self-authenticating business records under Rule 902(11) with a records custodian's certificate. Browne contended the chat records were not properly authenticated and should not have been admitted. The Third Circuit held the chats were not self-authenticating business records, but affirmed because the trial record contained more than sufficient extrinsic evidence linking Browne to the chats.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "Facebook chat logs are not self-authenticating business records under Rule 902(11) with a custodian certificate, but they may be authenticated under Rule 901 by sufficient extrinsic evidence linking the defendant to the chats."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

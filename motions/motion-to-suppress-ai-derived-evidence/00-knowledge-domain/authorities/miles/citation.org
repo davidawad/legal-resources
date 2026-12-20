@@ -1,0 +1,27 @@
+* toa:miles
+:PROPERTIES:
+:ID: toa:miles
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: f2d9b5b979a946ebc674ffb3fb9c703c43dac4366997d8bbd0b06fdda74b6b27
+:KIND_: authority
+:CITE: State v. Miles, 264 N.J. 209 (N.J. 2026)
+:URL: https://www.njcourts.gov/system/files/court-opinions/2026/a_41_24.pdf
+:RETRIEVED_AT: 2026-12-19T21:51:23.333015-06:00
+:RAW_FILE: miles.pdf
+:SHA256_: 400e05cb96bb71e2b624a22f2ed80e0fbd776afd64ffcf4e38f0a5bc2b34bb87
+:QUOTES: []
+:AUTHORITY_KEY: case/264/n.j./209
+:NAME: State v. Miles
+:FACTS: The State used facial-recognition technology in its investigation of defendant Tybear Miles and provided limited discovery about it. Defense counsel moved to compel discovery on the facial-recognition evidence. The Court considered the scope of discovery in this interlocutory appeal.
+:END:
+#+begin_src json :field holdings
+[
+  "The State must produce discovery identifying the facial-recognition tools and materials it used in its investigation, and discovery on how it used those tools and materials to prosecute the defendant; proprietary information may be subject to a protective order and a particularized-need showing."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

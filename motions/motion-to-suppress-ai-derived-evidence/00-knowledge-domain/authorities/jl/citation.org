@@ -1,0 +1,28 @@
+* toa:jl
+:PROPERTIES:
+:ID: toa:jl
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 55da9e432c8f9601f5b249f22416e7d50bb7fa16f5d0e5982af9afb9e6f4dbd7
+:KIND_: authority
+:CITE: Florida v. J.L., 529 U.S. 266 (2000)
+:URL: https://www.law.cornell.edu/supremecourt/text/529/266
+:RETRIEVED_AT: 2026-12-19T21:49:04.495843-06:00
+:RAW_FILE: jl.pdf
+:SHA256_: 0f741dd4c7f4a90643be14f3d19ec23ece923a3e9571bc88f4b275830c3ef8bc
+:QUOTES: []
+:AUTHORITY_KEY: case/529/u.s./266
+:FIRST_PAGE: 266
+:NAME: Florida v. J.L.
+:FACTS: An anonymous caller told Miami-Dade police that a young black male in a plaid shirt at a particular bus stop was carrying a gun. Officers went to the bus stop, saw three black males, one wearing a plaid shirt, and observed no firearm or unusual movement. One officer frisked J.L. and seized a gun from his pocket.
+:END:
+#+begin_src json :field holdings
+[
+  "An anonymous tip that a person is carrying a gun is not, without more, sufficient to justify a police officer's stop and frisk of that person."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

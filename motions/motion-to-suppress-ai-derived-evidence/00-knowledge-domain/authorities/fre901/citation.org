@@ -1,0 +1,22 @@
+* toa:fre901
+:PROPERTIES:
+:ID: toa:fre901
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: a7c63bc792da355ebec362fe72bec627d3925b187fc0c014da5f38f198261d0b
+:KIND_: authority
+:CITE: Fed. R. Evid. 901
+:URL: https://www.law.cornell.edu/rules/fre/rule_901
+:RETRIEVED_AT: 2026-12-19T21:52:10.684181-06:00
+:RAW_FILE: fre901.html
+:SHA256_: e951a0944684eb217a76025f3d5a22496c7d50014da0af97fd3e1fb54ba68d45
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.fre/901
+:WHAT_IT_IS: Federal Rule of Evidence 901 governing authentication of evidence, including evidence describing a process or system.
+:OPERATIVE_TEXT: To satisfy the requirement of authenticating or identifying an item of evidence, the proponent must produce evidence sufficient to support a finding that the item is what the proponent claims it is.
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

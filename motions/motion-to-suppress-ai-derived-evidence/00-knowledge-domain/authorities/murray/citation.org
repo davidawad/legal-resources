@@ -1,0 +1,28 @@
+* toa:murray
+:PROPERTIES:
+:ID: toa:murray
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 9504f2a7feecd309692de0dd938b4a8fabb76bc2c657e9b48420cde10054ff89
+:KIND_: authority
+:CITE: Murray v. United States, 487 U.S. 533 (1988)
+:URL: https://www.law.cornell.edu/supremecourt/text/487/533
+:RETRIEVED_AT: 2026-12-19T21:49:42.684055-06:00
+:RAW_FILE: murray.pdf
+:SHA256_: a0d2c1e33ee018bb9d48a14eca998e188df965e55a519c2e5469d63fb0bef4b5
+:QUOTES: []
+:AUTHORITY_KEY: case/487/u.s./533
+:FIRST_PAGE: 533
+:NAME: Murray v. United States
+:FACTS: Federal agents entered a warehouse without a warrant and saw bales of marijuana, then left without seizing them and obtained a warrant later. The agents' affidavit for the later warrant did not rely on information obtained during the initial entry, and they seized the marijuana under the warrant. The question was whether the evidence discovered under the warrant had to be suppressed because of the initial illegal entry.
+:END:
+#+begin_src json :field holdings
+[
+  "Evidence first observed in an illegal entry is admissible if it is later discovered during a search under a warrant that is wholly independent of the illegal entry, meaning the decision to seek the warrant was not prompted by what the agents saw during the entry and the warrant's information was not derived from that entry."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

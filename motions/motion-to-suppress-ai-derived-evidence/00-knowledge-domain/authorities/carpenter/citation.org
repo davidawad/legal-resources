@@ -1,0 +1,27 @@
+* toa:carpenter
+:PROPERTIES:
+:ID: toa:carpenter
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 1bd17ac4d01f9aa47898ab33876a1f5dd258a620524c490c6a4f38adaaa40441
+:KIND_: authority
+:CITE: Carpenter v. United States, 585 U.S. 296 (2018)
+:URL: https://www.law.cornell.edu/supremecourt/text/16-402
+:RETRIEVED_AT: 2026-12-19T21:49:55.740108-06:00
+:RAW_FILE: carpenter.pdf
+:SHA256_: 957dd4a8a521febb07019e4ccd45b57bb7f92d1df806bc5b786785059e5c03e6
+:QUOTES: []
+:AUTHORITY_KEY: case/585/u.s./296
+:NAME: Carpenter v. United States
+:FACTS: Police investigating a series of robberies obtained court orders under the Stored Communications Act for Carpenter's historical cell-site location records, covering 127 days, from his wireless carriers. The records placed Carpenter's phone near several of the robberies. Carpenter moved to suppress the records, arguing the government needed a warrant supported by probable cause.
+:END:
+#+begin_src json :field holdings
+[
+  "The government's acquisition of historical cell-site location records from a wireless carrier is a Fourth Amendment search, and the government generally must obtain a warrant supported by probable cause before acquiring such records."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

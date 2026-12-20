@@ -1,0 +1,27 @@
+* toa:mitchell
+:PROPERTIES:
+:ID: toa:mitchell
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: ff6103da18d298db9aca4ea6e6e3962179d7b06cb452ebeb0bcd2b7be5846083
+:KIND_: authority
+:CITE: United States v. Mitchell, 565 F.3d 1347 (11th Cir. 2009)
+:URL: https://media.ca11.uscourts.gov/opinions/pub/files/200810791.pdf
+:RETRIEVED_AT: 2026-12-19T21:49:36.076496-06:00
+:RAW_FILE: mitchell.pdf
+:SHA256_: 5c81f1efd92594533541852de3c6deacce18ebe25884f3eb54bf173eb1500d75
+:QUOTES: []
+:AUTHORITY_KEY: case/565/f.3d/1347
+:NAME: United States v. Mitchell
+:FACTS: Agents went to Mitchell's home on child-pornography allegations, and after he consented to a search of a laptop, they seized the hard drive from his desktop computer. Agents waited 21 days after the seizure before presenting an application for a warrant to search the hard drive. The search of the drive produced child pornography, and the district court denied Mitchell's motion to suppress.
+:END:
+#+begin_src json :field holdings
+[
+  "A 21-day delay in obtaining a warrant to search a seized hard drive, with no adequate justification, was unreasonable under the Fourth Amendment, and the motion to suppress should have been granted."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

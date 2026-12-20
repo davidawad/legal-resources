@@ -1,0 +1,22 @@
+* toa:fre1003
+:PROPERTIES:
+:ID: toa:fre1003
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: ec40b26362a0a2a1a527714962e6158c04d8abc255097fdb3ec9e3b7c044bd62
+:KIND_: authority
+:CITE: Fed. R. Evid. 1003
+:URL: https://www.law.cornell.edu/rules/fre/rule_1003
+:RETRIEVED_AT: 2026-12-19T21:49:12.441615-06:00
+:RAW_FILE: fre1003.html
+:SHA256_: 14d228c8d98a13a17764c853892cd63b504422c1d90913423cc24589b4db83cb
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.fre/1003
+:WHAT_IT_IS: Fed. R. Evid. 1003 makes a duplicate admissible like an original unless a genuine question about authenticity is raised or admission would be unfair.
+:OPERATIVE_TEXT: A duplicate is admissible to the same extent as the original unless a genuine question is raised about the original’s authenticity or the circumstances make it unfair to admit the duplicate.
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

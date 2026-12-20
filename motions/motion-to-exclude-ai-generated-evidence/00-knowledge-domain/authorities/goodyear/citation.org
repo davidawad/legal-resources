@@ -1,0 +1,28 @@
+* toa:goodyear
+:PROPERTIES:
+:ID: toa:goodyear
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 6278d71c96fd4d575b5cb8d725952e69e2e455b51205a84cc3c37bfbf7a795be
+:KIND_: authority
+:CITE: Goodyear Tire & Rubber Co. v. Haeger, 581 U.S. 101 (2017)
+:URL: https://www.law.cornell.edu/supremecourt/text/15-1406
+:RETRIEVED_AT: 2026-12-19T21:49:10.912864-06:00
+:RAW_FILE: goodyear.pdf
+:SHA256_: a3643cda114c6e1d47449d533b047b0828cdd69b85bfb70ead5f2b6f81a0c374
+:QUOTES: []
+:AUTHORITY_KEY: goodyear
+:NAME: Goodyear Tire & Rubber Co. v. Haeger
+:FACTS: The Haegers sued Goodyear over a tire failure, and during discovery Goodyear withheld test results the Haegers had requested. After the parties settled, the Haegers sought sanctions, and the District Court used its inherent power to award all $2.7 million in fees and costs incurred after Goodyear's first dishonest discovery response, which the Ninth Circuit affirmed. The Supreme Court reversed and remanded for fees to be reassessed under a but-for causation requirement.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "When a federal court sanctions bad-faith conduct under its inherent authority by ordering a litigant to pay the other side's legal fees, the award is limited to the fees the innocent party incurred solely because of the misconduct, that is, the fees it would not have incurred but for the bad faith."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

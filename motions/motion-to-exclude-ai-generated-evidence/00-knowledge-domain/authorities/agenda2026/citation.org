@@ -1,0 +1,21 @@
+* toa:agenda2026
+:PROPERTIES:
+:ID: toa:agenda2026
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 5dced9ca15f7545c31838a9f07286cc4850190222bff88dfaef085575c93e024
+:KIND_: authority
+:CITE: Advisory Comm. on Evidence Rules, Agenda Book (Oct. 15, 2026)
+:URL: https://www.uscourts.gov/sites/default/files/document/2026-10-evidence-rules-agenda-book.pdf
+:RETRIEVED_AT: 2026-12-19T21:49:32.212918-06:00
+:RAW_FILE: agenda2026.pdf
+:SHA256_: 42c47c7156b184803c29410cbbf980d0e3cd9f8b0d3ce1492d8d2d3056973315
+:HOLDINGS: []
+:QUOTES: []
+:WHAT_IT_IS: Advisory Committee on Evidence Rules agenda book for its October 15, 2026 meeting, including the deepfake panel and the status of draft Rule 901(c).
+:OPERATIVE_TEXT: The Committee has prepared, but not finally approved, a new Rule 901(c) that would require the opponent to provide evidence sufficient to support a finding that a challenged item was a deepfake
+:AUTHORITY_KIND: secondary
+:END:
+** Holdings
+
+** Quotes

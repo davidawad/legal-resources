@@ -1,0 +1,28 @@
+* toa:smithaz
+:PROPERTIES:
+:ID: toa:smithaz
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: c3792c967a8f5398cf3a83c90118380b41d46914dab5139aa311351a70846f8a
+:KIND_: authority
+:CITE: Smith v. Arizona, 602 U.S. 779 (2024)
+:URL: https://www.supremecourt.gov/opinions/23pdf/22-899_97be.pdf
+:RETRIEVED_AT: 2026-12-19T21:50:44.650875-06:00
+:RAW_FILE: smithaz.pdf
+:SHA256_: 6063b9523b52bfdb5471fb55e6377468fdfcf631dfe3da6d0e1bd31895630c20
+:QUOTES: []
+:AUTHORITY_KEY: case/602/u.s./779
+:NAME: Smith v. Arizona
+:FACTS: Arizona crime lab analyst Rast tested seized drugs and wrote notes and a signed report, then left the lab before trial. The State called substitute analyst Longoni, who conveyed what Rast's records showed and then gave his own opinion on each item. Smith was convicted, and the Arizona Court of Appeals rejected his Confrontation Clause challenge because the absent analyst's statements were used only to show the basis of the testifying expert's opinion.
+:END:
+#+begin_src json :field holdings
+[
+  "When an expert conveys an absent analyst's statements in support of the expert's opinion, and the statements provide that support only if true, the statements come into evidence for their truth and are subject to the Confrontation Clause.",
+  "The Court vacated the Arizona Court of Appeals judgment and remanded to decide in the first instance whether the absent analyst's statements were testimonial, including any forfeiture question."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

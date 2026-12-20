@@ -1,0 +1,22 @@
+* toa:fre1008
+:PROPERTIES:
+:ID: toa:fre1008
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: a4071d42bdb51480965589bcd5c0496758ff06d1d18b16bb654558b16ed39523
+:KIND_: authority
+:CITE: Fed. R. Evid. 1008
+:URL: https://www.law.cornell.edu/rules/fre/rule_1008
+:RETRIEVED_AT: 2026-12-19T21:49:18.821659-06:00
+:RAW_FILE: fre1008.html
+:SHA256_: c6c57f6008f3ceabb2372de9ebb45a5f0daeab90b1251c1cb182f41fadc3905a
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.fre/1008
+:WHAT_IT_IS: Fed. R. Evid. 1008 allocates functions between court and jury: the court decides the factual conditions for secondary evidence, while the jury decides certain fact issues under Rule 104(b).
+:OPERATIVE_TEXT: Ordinarily, the court determines whether the proponent has fulfilled the factual conditions for admitting other evidence of the content of a writing, recording, or photograph under Rule 1004 or 1005.
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

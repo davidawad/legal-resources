@@ -1,0 +1,28 @@
+* toa:nix
+:PROPERTIES:
+:ID: toa:nix
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: a303ce467a26d12e9905c0257ba4a8319fe16cf6625df4e7438bb4389df73892
+:KIND_: authority
+:CITE: Nix v. Williams, 467 U.S. 431 (1984)
+:URL: https://www.law.cornell.edu/supremecourt/text/467/431
+:RETRIEVED_AT: 2026-12-19T21:49:45.885694-06:00
+:RAW_FILE: nix.pdf
+:SHA256_: 04874a971202e6494eaf1bb7cd0c5678e58d11dfba4eb28823074cae02cd93d9
+:QUOTES: []
+:AUTHORITY_KEY: case/467/u.s./431
+:FIRST_PAGE: 431
+:NAME: Nix v. Williams
+:FACTS: After Williams was charged with the murder of a young girl, police interrogated him in violation of his right to counsel, and he led officers to the victim's body. A volunteer search party was already combing the area toward the same location, and the body would have been found by that search. The state trial court admitted evidence about the body's discovery and condition at Williams's second trial.
+:END:
+#+begin_src json :field holdings
+[
+  "Evidence of the discovery and condition of the body is admissible under the inevitable discovery exception if the prosecution proves by a preponderance of the evidence that the evidence would ultimately or inevitably have been discovered by lawful means."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

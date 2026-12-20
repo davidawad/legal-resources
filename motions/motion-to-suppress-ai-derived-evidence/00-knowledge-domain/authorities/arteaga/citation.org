@@ -1,0 +1,27 @@
+* toa:arteaga
+:PROPERTIES:
+:ID: toa:arteaga
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 5729d537fdf0f237e4f3e4a9ff37081a8d183a14b9971696ad521ebac024ce74
+:KIND_: authority
+:CITE: State v. Arteaga, 476 N.J. Super. 36 (App. Div. 2023)
+:URL: https://www.njcourts.gov/system/files/court-opinions/2023/a3078-21.pdf
+:RETRIEVED_AT: 2026-12-19T21:51:19.141290-06:00
+:RAW_FILE: arteaga.pdf
+:SHA256_: f5a80b6a5ba3ac11b9a4559d70958eebd8cca5056c5b23d80cafd721c230b6ea
+:QUOTES: []
+:AUTHORITY_KEY: case/476/n.j.super./36
+:NAME: State v. Arteaga
+:FACTS: Police used facial-recognition technology to develop a picture of the defendant from surveillance footage, and that picture was used to identify and charge him. The trial court denied his motion to compel discovery about the technology. The Appellate Division reversed and remanded.
+:END:
+#+begin_src json :field holdings
+[
+  "The Appellate Division reversed the denial of discovery about the facial-recognition technology used to develop the identification of the defendant and remanded for further proceedings."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

@@ -1,0 +1,28 @@
+* toa:demissie
+:PROPERTIES:
+:ID: toa:demissie
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: e5287f47738d74d88abd5eed2a1ec7a8ae8b80097464f920cb33da1c73f7e06e
+:KIND_: authority
+:CITE: Demissie v. Ford, No. 2:25-cv-00504-GMN-EJY, ECF No. 105 (D. Nev. Oct. 2, 2025)
+:URL: https://www.damiencharlotin.com/documents/2965/0_1.pdf
+:RETRIEVED_AT: 2026-12-19T21:49:05.499796-06:00
+:RAW_FILE: demissie.pdf
+:SHA256_: ec7280c93c38a3db97fbaa0161d91030ba272ef9165adb5b3ad3f4437891cd38
+:QUOTES: []
+:AUTHORITY_KEY: demissie
+:NAME: Demissie v. Ford
+:FACTS: Plaintiff Daniel Demissie sued the Attorney General of Nevada, Las Vegas Metropolitan Police Department officers and casino defendants, and the defendants' exhibits, including body-worn camera footage, were filed under seal. Plaintiff sought sanctions, contending the footage contained deepfake alterations introduced by defense counsel. The Magistrate Judge confirmed the sealing order and denied plaintiff's request for sanctions because plaintiff offered no evidence that Metro altered or fabricated the footage.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "A plaintiff's unsupported contention that body-worn camera footage was altered or fabricated does not warrant sanctions, although information demonstrating a credible basis for finding fabrication or alteration could change the result."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

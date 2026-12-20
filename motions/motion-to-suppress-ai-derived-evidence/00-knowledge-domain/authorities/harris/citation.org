@@ -1,0 +1,28 @@
+* toa:harris
+:PROPERTIES:
+:ID: toa:harris
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: daf9cb6674c349218c98f4082b0c277d0a004b1805ec119f785d429c1ab3efff
+:KIND_: authority
+:CITE: Florida v. Harris, 568 U.S. 237 (2013)
+:URL: https://www.law.cornell.edu/supremecourt/text/11-817
+:RETRIEVED_AT: 2026-12-19T21:49:10.526088-06:00
+:RAW_FILE: harris.pdf
+:SHA256_: 82dd6b80d7a52d2205e7a88a5e1e5c83acf102d4798958ecdda5ea35c93c4ae4
+:QUOTES: []
+:AUTHORITY_KEY: case/568/u.s./237
+:FIRST_PAGE: 237
+:NAME: Florida v. Harris
+:FACTS: Officer Wheetley stopped Harris's truck and, after Harris refused consent to a search, ran his trained narcotics dog, Aldo, around the truck, and Aldo alerted. The ensuing search revealed pseudoephedrine and other methamphetamine-manufacturing ingredients, and Harris was arrested. The Florida Supreme Court held that the dog's field records were required to establish probable cause, and the State petitioned for review.
+:END:
+#+begin_src json :field holdings
+[
+  "A drug-detection dog's alert provides probable cause to search when the State shows the dog's training and certification records support its reliability, and the court must assess probable cause by the totality of the circumstances rather than a rigid evidentiary checklist."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

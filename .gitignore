@@ -1,0 +1,13 @@
+dist/
+*/tok.toml
+motions/*/tok.toml
+.DS_Store
+# Copyrighted secondary sources and a commercial reporter page: kept locally for the
+# linter, not redistributed. The citation.org card in each folder links the source.
+motions/*/00-knowledge-domain/authorities/fan/fan.pdf*
+motions/*/00-knowledge-domain/authorities/roth/roth.html*
+motions/*/00-knowledge-domain/authorities/wakefield/wakefield.html*
+motions/*/research/fan.pdf
+motions/*/research/kerrpres.pdf
+motions/*/research/roth.html
+motions/*/research/wakefield.html

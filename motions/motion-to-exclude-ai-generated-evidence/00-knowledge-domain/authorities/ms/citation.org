@@ -1,0 +1,28 @@
+* toa:ms
+:PROPERTIES:
+:ID: toa:ms
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 6d2321deabef405ad634a6f5c99f5c51f633bdda624b1389338778727cd8dbca
+:KIND_: authority
+:CITE: Matter of M.S., 2026 NY Slip Op 00825 (N.Y. Feb. 17, 2026)
+:URL: https://www.damiencharlotin.com/documents/2970/Matter_of_M.S..pdf
+:RETRIEVED_AT: 2026-12-19T21:49:32.001779-06:00
+:RAW_FILE: ms.pdf
+:SHA256_: 51f0d312b9f49aa1fbf33ae63682f2e7c7a53d5f764f84f6bd9ba2ac6917564f
+:QUOTES: []
+:AUTHORITY_KEY: ms
+:NAME: Matter of M.S.
+:FACTS: Erie County brought child abuse proceedings against a mother after videos surfaced that appeared to show her former boyfriend sexually abusing her child, and Family Court admitted the videos over objection based on testimony from the FBI agent who recovered them and a police investigator who confirmed the setting matched the family home. The Appellate Division affirmed, holding that any uncertainty about authenticity went to weight rather than admissibility. The New York Court of Appeals reversed, holding the videos were not properly authenticated because the county did not establish their reliability.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "Videos are not properly authenticated when the proponent does not establish their reliability, and matching circumstantial details in a video to personal observations is a more suspect form of authentication because fabricated videos leverage real details from real photos and places."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

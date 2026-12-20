@@ -1,0 +1,22 @@
+* toa:amend5
+:PROPERTIES:
+:ID: toa:amend5
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 67df11bf26d7e002191c3c092ccf1eb90f0eb87c5b32ca6d1623d2da560103b0
+:KIND_: authority
+:CITE: U.S. Const. amend. V
+:URL: https://www.law.cornell.edu/constitution/fifth_amendment
+:RETRIEVED_AT: 2026-12-19T21:51:40.194639-06:00
+:RAW_FILE: amend5.html
+:SHA256_: 3a8e930564cf7ec8640b9c19558766392b0878d64b0d81852fa16972078e1151
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.const/amend/v
+:WHAT_IT_IS: The Fifth Amendment text including the Due Process Clause.
+:OPERATIVE_TEXT: nor be deprived of life, liberty, or property, without due process of law
+:AUTHORITY_KIND: authority
+:END:
+** Holdings
+
+** Quotes

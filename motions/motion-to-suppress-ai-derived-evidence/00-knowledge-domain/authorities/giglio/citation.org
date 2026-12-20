@@ -1,0 +1,28 @@
+* toa:giglio
+:PROPERTIES:
+:ID: toa:giglio
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 70789e12f589aae048583b20b0483ff25f1844106168abea55b54dce13d8f1bd
+:KIND_: authority
+:CITE: Giglio v. United States, 405 U.S. 150 (1972)
+:URL: https://tile.loc.gov/storage-services/service/ll/usrep/usrep405/usrep405150/usrep405150.pdf
+:RETRIEVED_AT: 2026-12-19T21:50:51.290608-06:00
+:RAW_FILE: giglio.pdf
+:SHA256_: bce7130da20dd9fbbd71a63d6cc86af11cccfe33407f18ac72362d9539596f0d
+:QUOTES: []
+:AUTHORITY_KEY: case/405/u.s./150
+:FIRST_PAGE: 150
+:NAME: Giglio v. United States
+:FACTS: Giglio was convicted of passing forged money orders. The Government's key witness had been promised he would not be prosecuted if he testified, and the Government did not disclose that promise. The prosecutor who presented the case to the grand jury admitted making the promise, while the trial prosecutor did not know of it.
+:END:
+#+begin_src json :field holdings
+[
+  "Nondisclosure of a promise of leniency to a key government witness, where the witness's reliability may determine guilt or innocence, violates due process; the prosecutor's office's failure to disclose is not excused by the trial prosecutor's lack of knowledge, and a new trial is required."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

@@ -1,0 +1,22 @@
+* toa:fan
+:PROPERTIES:
+:ID: toa:fan
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: d83a9f3c41cbeb7ec4fc9daa53b008c578659c5a1d7cc946d60112060f17cced
+:KIND_: authority
+:CITE: Mary D. Fan, AI-Enhanced Evidence, 105 B.U. L. Rev. 2149 (2025)
+:URL: https://www.bu.edu/bulawreview/files/2026/05/FAN.pdf
+:RETRIEVED_AT: 2026-12-19T21:52:25.418420-06:00
+:RAW_FILE: fan.pdf
+:SHA256_: a21a7ba569b89bcf6b3e3f4d2f4f17647e0608e26ba18b6795eb807fc3cc0316
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: journal/105/b.u.l.rev./2149
+:WHAT_IT_IS: Law review article by Mary D. Fan on AI-enhanced evidence and the risk of raising admissibility barriers for digitally enhanced evidence.
+:OPERATIVE_TEXT: The Article distinguishes between AI-enhanced evidence and AI-generated deepfakes to analyze how fear of a rare event in courtroom evidence poses the risk of undermining the far more prevalent practice of digitally enhanced evidence in courts.
+:AUTHORITY_KIND: secondary
+:END:
+** Holdings
+
+** Quotes

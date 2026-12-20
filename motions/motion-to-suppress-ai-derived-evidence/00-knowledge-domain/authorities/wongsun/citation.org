@@ -1,0 +1,28 @@
+* toa:wongsun
+:PROPERTIES:
+:ID: toa:wongsun
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: b6efcadeb82108382e776d78ca3069c1035ec5fc1ff8804a5f71f7bc3c2d9238
+:KIND_: authority
+:CITE: Wong Sun v. United States, 371 U.S. 471 (1963)
+:URL: https://www.law.cornell.edu/supremecourt/text/371/471
+:RETRIEVED_AT: 2026-12-19T21:49:39.278407-06:00
+:RAW_FILE: wongsun.pdf
+:SHA256_: 1ce6b78173004e280aca414e95720c40149b6f7deb2ff08e3a033bb75f03367b
+:QUOTES: []
+:AUTHORITY_KEY: case/371/u.s./471
+:FIRST_PAGE: 471
+:NAME: Wong Sun v. United States
+:FACTS: Narcotics agents, without a warrant or probable cause, broke into the living quarters of Toy's laundry and arrested Toy, who then made incriminating statements implicating Wong Sun. Agents later arrested Wong Sun in his home without probable cause, and he made an unsigned statement after being arraigned and released on his own recognizance. The Court considered whether the statements obtained through the unlawful entry and arrest were admissible.
+:END:
+#+begin_src json :field holdings
+[
+  "Verbal evidence derived from an unlawful entry or arrest is excludable as fruit of the poisonous tree unless the connection between the evidence and the illegality has become so attenuated as to dissipate the taint."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

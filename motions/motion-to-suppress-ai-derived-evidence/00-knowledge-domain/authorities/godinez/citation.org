@@ -1,0 +1,28 @@
+* toa:godinez
+:PROPERTIES:
+:ID: toa:godinez
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 01c2974530644700a002368545527ff2cf8da8515ae8b27f884882e0c1d5a99d
+:KIND_: authority
+:CITE: United States v. Godinez, 7 F.4th 628 (7th Cir. 2021)
+:URL: https://law.justia.com/cases/federal/appellate-courts/ca7/19-3425/19-3425-2021-08-04.html
+:RETRIEVED_AT: 2026-12-19T21:51:05.175892-06:00
+:RAW_FILE: godinez.pdf
+:SHA256_: e0d3c30209090fa782b387f1b0e12be83008edda96ebcd3307778804f8153a28
+:QUOTES: []
+:AUTHORITY_KEY: case/7/f.4th/628
+:NAME: United States v. Godinez
+:FACTS: Godinez was convicted of forcibly assaulting a federal officer with a deadly weapon and of discharging a firearm during a crime of violence, arising from a shooting in which a federal agent was injured. The government offered ballistics evidence and ShotSpotter evidence. Godinez asked for a Daubert hearing on ShotSpotter's methodology several times, and the district court declined and admitted the evidence on written submissions and argument.
+:END:
+#+begin_src json :field holdings
+[
+  "The district court did not adequately vet ShotSpotter's methodology under Rule 702 and Daubert before admitting the ShotSpotter evidence, but the error was harmless because a rational jury could have found guilt without it, so the convictions were affirmed.",
+  "The district court properly admitted the ballistics evidence concerning the shots fired, and the lack of the recovered gun and imperfect chain of custody did not make the recovered casings inadmissible."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

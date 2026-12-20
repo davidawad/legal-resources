@@ -1,0 +1,28 @@
+* toa:leon
+:PROPERTIES:
+:ID: toa:leon
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 825110adedf7b769026dc843f86db3285871fe0570a3693d5b31864ec0a6700b
+:KIND_: authority
+:CITE: United States v. Leon, 468 U.S. 897 (1984)
+:URL: https://www.law.cornell.edu/supremecourt/text/468/897
+:RETRIEVED_AT: 2026-12-19T21:49:17.025491-06:00
+:RAW_FILE: leon.pdf
+:SHA256_: 569ae7c31f9b8034254d0bd7598c0a53657b310e95b73cadc59d6cfe118378f8
+:QUOTES: []
+:AUTHORITY_KEY: case/468/u.s./897
+:FIRST_PAGE: 897
+:NAME: United States v. Leon
+:FACTS: Based on an informant's tip and a drug investigation, police obtained a warrant to search several residences and automobiles for narcotics. The reviewing courts later found the supporting affidavit insufficient to establish probable cause, and the district court suppressed the evidence. The officers had acted in objectively reasonable reliance on the warrant that a neutral magistrate had issued.
+:END:
+#+begin_src json :field holdings
+[
+  "The Fourth Amendment exclusionary rule does not bar use in the prosecution's case-in-chief of evidence obtained in objectively reasonable reliance on a search warrant later held invalid, unless the magistrate was misled, the magistrate abandoned his judicial role, or the warrant was so facially deficient that no officer could reasonably presume it valid."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

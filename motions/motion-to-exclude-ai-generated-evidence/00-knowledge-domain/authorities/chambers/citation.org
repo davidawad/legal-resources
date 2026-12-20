@@ -1,0 +1,29 @@
+* toa:chambers
+:PROPERTIES:
+:ID: toa:chambers
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: a2fc991e21d809da4fd21fdb7f7ea0e751c769de5406b902567c4d3dc5cf20e5
+:KIND_: authority
+:CITE: Chambers v. NASCO, Inc., 501 U.S. 32 (1991)
+:URL: https://www.law.cornell.edu/supremecourt/text/501/32
+:RETRIEVED_AT: 2026-12-19T21:48:56.872011-06:00
+:RAW_FILE: chambers.pdf
+:SHA256_: f7b8aec3ef74b737d10cee7167634dff91b996ce2f39ce6fde849e0211e314c9
+:QUOTES: []
+:AUTHORITY_KEY: chambers
+:FIRST_PAGE: 32
+:NAME: Chambers v. NASCO, Inc.
+:FACTS: Chambers, the sole shareholder and director of a company that operated a Louisiana television station, agreed to sell the station's assets to NASCO and then acted, before and after NASCO sued, to frustrate the sale. On remand after NASCO won on the merits, the District Court sanctioned Chambers under its inherent power with attorney's fees and expenses of almost $1 million. The Supreme Court held the District Court properly invoked its inherent power for that bad-faith conduct.
+:AUTHORITY_KIND: case
+:END:
+#+begin_src json :field holdings
+[
+  "Federal courts may assess attorney's fees as a sanction under their inherent power when a party acts in bad faith, vexatiously, wantonly, or for oppressive reasons, and neither 28 U.S.C. § 1927 nor the Federal Rules of Civil Procedure displace that power for the same conduct."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

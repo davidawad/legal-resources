@@ -1,0 +1,22 @@
+* toa:fre707
+:PROPERTIES:
+:ID: toa:fre707
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 500202f1fe43e1df5af7a969c3bb4e1e7d0a288a8b7800b99354f37b511d5004
+:KIND_: authority
+:CITE: Proposed Fed. R. Evid. 707 (published for comment Aug. 2025; withdrawn for further study May 2026), in Advisory Comm. on Evidence Rules, Agenda Book (Oct. 15, 2026)
+:URL: https://www.uscourts.gov/sites/default/files/document/2026-10-evidence-rules-agenda-book.pdf
+:RETRIEVED_AT: 2026-12-19T21:52:14.238769-06:00
+:RAW_FILE: fre707.pdf
+:SHA256_: 42c47c7156b184803c29410cbbf980d0e3cd9f8b0d3ce1492d8d2d3056973315
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.fre/707
+:WHAT_IT_IS: Proposed Federal Rule of Evidence 707 on machine-generated evidence offered without an expert, reproduced in the Advisory Committee's October 15, 2026 agenda book, which the Committee has withdrawn for further study.
+:OPERATIVE_TEXT: When machine-generated evidence is offered without an expert witness and would be subject to Rule 702 if testified to by a witness, the court may admit the evidence only if it satisfies the requirements of Rule 702(a)-(d).
+:AUTHORITY_KIND: secondary
+:END:
+** Holdings
+
+** Quotes

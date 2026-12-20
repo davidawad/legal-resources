@@ -1,0 +1,28 @@
+* toa:franks
+:PROPERTIES:
+:ID: toa:franks
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: fecd746787bacbf4ce677f7aa6b9a43e68fc2a408a267dad2002916c9d33c9a6
+:KIND_: authority
+:CITE: Franks v. Delaware, 438 U.S. 154 (1978)
+:URL: https://www.law.cornell.edu/supremecourt/text/438/154
+:RETRIEVED_AT: 2026-12-19T21:49:13.679847-06:00
+:RAW_FILE: franks.pdf
+:SHA256_: 89c2ba3f770e7278e2980aae0581a7869a1333ed271dcbd905024701bb1dcbea
+:QUOTES: []
+:AUTHORITY_KEY: case/438/u.s./154
+:FIRST_PAGE: 154
+:NAME: Franks v. Delaware
+:FACTS: Police arrested Franks after a rape victim identified him, and officers obtained a warrant to search his apartment on the basis of a sworn affidavit. Franks moved to suppress the evidence and alleged that the affiant's statements were deliberately or recklessly false, but the Delaware courts refused to hold a hearing because the defendant had not made a preliminary showing that the affidavit was false. The Delaware Supreme Court affirmed.
+:END:
+#+begin_src json :field holdings
+[
+  "Where the defendant makes a substantial preliminary showing that the affiant deliberately or with reckless disregard for the truth included a false statement necessary to probable cause, the Fourth Amendment requires a hearing at the defendant's request, and if falsity is proven and the remaining affidavit does not establish probable cause, the fruits of the search must be suppressed."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

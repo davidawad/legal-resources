@@ -1,0 +1,22 @@
+* toa:frcrp16
+:PROPERTIES:
+:ID: toa:frcrp16
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 989d4feb035584fb368447c326140a754c07405d70660d2aa7ad4972880c345e
+:KIND_: authority
+:CITE: Fed. R. Crim. P. 16
+:URL: https://www.law.cornell.edu/rules/frcrmp/rule_16
+:RETRIEVED_AT: 2026-12-19T21:51:51.971744-06:00
+:RAW_FILE: frcrp16.html
+:SHA256_: f2618d80345e028dcad44111ac1aa2c5c100d9b493e141aa0c5b75ec0c88b08b
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.frcrmp/16
+:WHAT_IT_IS: Federal Rule of Criminal Procedure 16 governing government disclosure of documents, objects, reports of tests, and expert witness information.
+:OPERATIVE_TEXT: (i) the item is material to preparing the defense; (ii) the government intends to use the item in its case-in-chief at trial; or (iii) the item was obtained from or belongs to the defendant.
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes

@@ -1,0 +1,22 @@
+* toa:frcp34
+:PROPERTIES:
+:ID: toa:frcp34
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: 306256953ad4b54544ecb9241cf7cd930d2bae450197d79308d7c7408f657ed6
+:KIND_: authority
+:CITE: Fed. R. Civ. P. 34
+:URL: https://www.law.cornell.edu/rules/frcp/rule_34
+:RETRIEVED_AT: 2026-12-19T21:48:44.560730-06:00
+:RAW_FILE: frcp34.html
+:SHA256_: 70463364943aaa0fe12830892994a06b21a6c2405ee913f924a1058468aa37e6
+:HOLDINGS: []
+:QUOTES: []
+:AUTHORITY_KEY: us.rules.frcp/34
+:WHAT_IT_IS: Fed. R. Civ. P. 34 lets a party request production of electronically stored information and specify its form.
+:OPERATIVE_TEXT: to produce and permit the requesting party or its representative to inspect, copy, test, or sample the following items in the responding party's possession, custody, or control
+:AUTHORITY_KIND: rule
+:END:
+** Holdings
+
+** Quotes
