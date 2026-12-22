@@ -1,0 +1,26 @@
+* toa:evreport
+:PROPERTIES:
+:ID: toa:evreport
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:SHA256: f0b8c94433c30eff7bac6b3b185f47bf78657501080699586f7c531441d2421c
+:KIND_: authority
+:CITE: Advisory Comm. on Evidence Rules, Report to the Standing Committee (Dec. 11, 2026)
+:URL: https://www.uscourts.gov/sites/default/files/document/2027-01_standing_committee_agenda_book.pdf
+:RETRIEVED_AT: 2026-12-20T23:55:09.399791-06:00
+:RAW_FILE: evrules-report-2026-12.pdf
+:SHA256_: 111e68eb63fc7bad672b2efa440f6af9692c4df0237c391eb7fa2f1b17e109ac
+:HOLDINGS: ["Not law: a committee report. The draft Rule 707 has not been republished or approved."]
+:QUOTES: []
+:FIRST_PAGE: 1
+:NAME: Report of the Advisory Committee on Evidence Rules (Dec. 11, 2026)
+:WHAT_IT_IS: The Evidence Rules Committee's report to the Standing Committee, Jan. 5, 2027 agenda book pp. 320-344; information item on AI evidence and revised draft Rule 707.
+:AUTHORITY_KIND: secondary
+:FACTS: Reports the revised draft of proposed Fed. R. Evid. 707 (AI output offered without an expert must meet Rule 702(a)-(d), ordinarily through an expert; notice required) and the formation of an AI subcommittee to decide whether any amendment is warranted.
+:OPERATIVE_TEXT: If evidence is a product of artificial intelligence and is offered without an expert witness, but would be subject to Rule 702 if testified to by a witness, the proponent must establish that the evidence: (1) will help the trier of fact; (2) is based on sufficient facts or data; (3) is the product of reliable principles and methods; and (4) reflects a reliable application of the principles and methods to the facts of the case. (Draft Rule 707(a), Report at 15-16.)
+:END:
+** Facts
+
+** Holdings
+
+** Quotes

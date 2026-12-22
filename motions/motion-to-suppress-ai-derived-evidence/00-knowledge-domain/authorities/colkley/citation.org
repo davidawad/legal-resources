@@ -1,0 +1,26 @@
+* toa:colkley
+:PROPERTIES:
+:ID: toa:colkley
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:KIND_: authority
+:CITE: United States v. Colkley, 899 F.2d 297 (4th Cir. 1990)
+:URL: https://static.case.law/f2d/899/html/0297-01.html
+:RETRIEVED_AT: 2026-12-22T13:39:41-0600
+:RAW_FILE: colkley.html
+:SHA256_: 95ef9bab52227da7e8c9412a5688d5640dffe06861a779a130e4f389c788468a
+:QUOTES: []
+:AUTHORITY_KEY: case/899/f.2d/297
+:NAME: United States v. Colkley
+:FACTS: An FBI affidavit for an arrest warrant left out that eyewitnesses had not picked the defendant from a photospread. The Fourth Circuit held no Franks hearing was required.
+:END:
+#+begin_src json :field holdings
+[
+  "Franks protects against omissions that are designed to mislead, or that are made in reckless disregard of whether they would mislead, the magistrate. An omission that is potentially relevant but not dispositive does not require a hearing."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

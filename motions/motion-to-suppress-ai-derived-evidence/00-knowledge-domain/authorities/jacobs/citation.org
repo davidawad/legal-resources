@@ -1,0 +1,26 @@
+* toa:jacobs
+:PROPERTIES:
+:ID: toa:jacobs
+:KIND: authority
+:SCHEMA: knowledge-org/1
+:KIND_: authority
+:CITE: United States v. Jacobs, 986 F.2d 1231 (8th Cir. 1993)
+:URL: https://static.case.law/f2d/986/html/1231-01.html
+:RETRIEVED_AT: 2026-12-22T13:39:41-0600
+:RAW_FILE: jacobs.html
+:SHA256_: 251f684d1eb2223cb914ae057fbb8e5b4289abf75816656ecbf9064777b5ecb5
+:QUOTES: []
+:AUTHORITY_KEY: case/986/f.2d/1231
+:NAME: United States v. Jacobs
+:FACTS: Police told the magistrate judge that a drug dog exhibited an interest in the defendant's package and did not say that the dog had failed to alert.
+:END:
+#+begin_src json :field holdings
+[
+  "Omitting that a drug dog had shown interest but had not alerted was at least reckless; with the fact added the affidavit did not support probable cause; under Leon a Franks violation is not excused. Reversed and remanded."
+]
+#+end_src
+** Facts
+
+** Holdings
+
+** Quotes

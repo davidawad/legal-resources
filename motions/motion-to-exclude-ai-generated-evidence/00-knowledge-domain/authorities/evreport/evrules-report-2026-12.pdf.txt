@@ -1,0 +1,1144 @@
+kd-text: sha256=111e68eb63fc7bad672b2efa440f6af9692c4df0237c391eb7fa2f1b17e109ac original=evrules-report-2026-12.pdf via=pdftotext pages=25
+[[page 1]]
+TAB 18
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 320 of 386
+[[page 2]]
+COMMITTEE ON RULES OF PRACTICE AND PROCEDURE
+OF THE
+
+JUDICIAL CONFERENCE OF THE UNITED STATES
+WASHINGTON, D.C. 20544
+JAMES C. DEVER III
+CHAIR
+
+CHAIRS OF ADVISORY COMMITTEES
+ALLISON H. EID
+APPELLATE RULES
+
+CAROLYN A. DUBAY
+SECRETARY
+
+MICHELLE M. HARNER
+BANKRUPTCY RULES
+SARAH S. VANCE
+CIVIL RULES
+MICHAEL W. MOSMAN
+CRIMINAL RULES
+JESSE M. FURMAN
+EVIDENCE RULES
+
+MEMORANDUM
+TO:
+
+Hon. James C. Dever III, Chair
+Committee on Rules of Practice and Procedure
+
+FROM:
+
+Hon. Jesse M. Furman, Chair
+Advisory Committee on Evidence Rules
+
+RE:
+
+Report of the Advisory Committee on Evidence Rules
+
+DATE:
+December 11, 2026
+_____________________________________________________________________________
+
+I. Introduction
+The Advisory Committee on Evidence Rules (the “Committee”) met on October 15,
+2026, at the Moakley United States Courthouse in Boston. On the morning of the meeting, the
+Committee held two panel discussions with experts on artificial intelligence (“AI”) to assist its
+work in considering amendments to regulate AI-generated evidence. In the afternoon, the
+Committee gave final approval to the proposed amendments to Rule 609, with revisions to the
+Committee Note to address concerns raised by members of the Executive Committee of the
+Judicial Conference. In addition, the Committee discussed its draft proposals on AI, as well as
+two rules that have been released for public comment, namely proposed amendments to Rules
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 321 of 386
+[[page 3]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 2
+
+104 and 902(1). Finally, the Committee considered and rejected a proposal to amend Rule 604,
+which covers interpreters.
+The Committee now recommends final approval of the proposed amendments to Rule
+609, as revised to accommodate recommendations from members of the Executive Committee.
+A full description of the Committee’s action and discussion can be found in the draft
+minutes of the Committee meeting, which are attached to this Report.
+
+II. Action Item
+A. Proposed Amendments to Rule 609 — for Final Approval
+In the Spring of 2026, after years of consideration and overwhelmingly positive public
+comment, the Committee recommended for final approval two modest amendments to Rule 609,
+which governs impeachment by evidence of a criminal conviction. The first would make the
+balancing test in Rule 609(a)(1)(B), which governs impeachment of a testifying criminal
+defendant with convictions not involving dishonesty or false statement, somewhat more
+exclusionary; and the second would specify that the ten-year period in subdivision (b) ends on
+the date that trial begins. In June 2026, the Standing Committee voted unanimously to send the
+proposed amendments to the Judicial Conference for final approval. Thereafter, however,
+members of the Executive Committee of the Judicial Conference raised some concerns to Judge
+Dever and me regarding sections of the Committee Note concerning Rule 609(a)(1)(B). In light
+of those concerns, the Standing Committee withdrew its recommendation and sent the proposed
+amendments back to the Committee for further consideration.
+At its October 2026 meeting, the Committee approved changes to the Committee Note to
+address the stated concerns of the Executive Committee members. With those changes, the
+Committee once again approved — by the same margin (a 7-2 vote) — the proposed
+amendments to Rule 609 for final approval. In support of the Committee’s recommendation that
+the proposed amendments be submitted to the Judicial Conference for final approval, I will first
+explain the history and basis of the Committee’s proposed amendments and then the
+Committee’s efforts to address the concerns raised by the Executive Committee members.
+1. The History of the Committee’s Consideration of Rule 609
+The Committee’s proposed amendments to Rule 609 were the product of careful
+deliberation over a lengthy period of time. The Committee first considered Rule 609 about ten
+years ago, when Magistrate Judge Tim Rice proposed an amendment that would abrogate Rule
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 322 of 386
+[[page 4]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 3
+
+609(a)(1) — so that impeachment with prior convictions would be limited to falsity convictions
+under Rule 609(a)(2). The Committee rejected the proposal.
+The Rule made it back onto the Committee’s agenda in 2022, when Professor Jeffrey
+Bellin of Vanderbilt Law School spoke at a symposium sponsored by the Committee. At the
+symposium, evidence scholars were asked: “If you could change one rule in the Evidence Rules,
+what would it be?” Professor Bellin argued that Rule 609 should be abrogated entirely. The
+Committee quickly rejected that proposal, after which Professor Bellin presented the Committee
+with a narrower proposal to abrogate only Rule 609(a)(1), the same proposal Magistrate Judge
+Rice had made five years earlier. The Committee saw nothing to change its previous view but
+agreed to keep the Rule on the agenda.
+In 2023, the Reporter presented a modest amendment to the Committee: a slight change
+to the test for impeaching testifying criminal defendants with convictions not involving
+dishonesty or false statement in Rule 609(a)(1)(B). Under the existing provision, the probative
+value of the conviction must outweigh its prejudicial effect. Under the amended test, the
+conviction would be admissible only if its probative value substantially outweighs its prejudicial
+effect. The amendment thus adds a single word to the existing balancing test.
+The modest proposal was based on an extensive review of case law conducted by the
+Reporter and Professor Liesa Richter, the Committee’s Academic Consultant (now Associate
+Reporter), which is summarized — and updated — in an attachment to this Report. The review
+showed many reported cases in which district courts admitted convictions that were either
+similar to the crime charged or otherwise inflammatory, contrary to the original balance struck
+by Congress. That problem was compounded by the fact that, under settled Supreme Court
+precedent, a defendant may appeal an adverse Rule 609 ruling only if he or she takes the stand at
+trial, so such appeals are relatively rare.
+The Department of Justice initially opposed even this more modest proposal, but its
+concerns were largely focused on the proposed Committee Note. The Reporter and the Chair
+worked closely with the Department of Justice to come up with a revised version of the Note that
+the Department of Justice could support. The result was the proposed amendment to Rule
+609(a)(1)(B) that, in 2025, was approved by the Committee and the Standing Committee for
+notice and public comment — with the Department of Justice voting in favor.
+The proposed amendment to Rule 609(a)(1)(B) was paired with a slight change to
+subdivision (b), which covers older convictions. Subdivision (b) is triggered when a conviction is
+more than ten years old. That ten-year period begins running from the date of conviction or
+release from confinement, whichever is later. But the current rule does not specify the end date
+of the ten-year period. The absence of any guidance in the rule has led courts to apply varying
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 323 of 386
+[[page 5]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 4
+
+dates, including the date of indictment for the trial at issue, the date that trial begins, and the date
+that the witness to be impeached actually testifies. The proposal approved by the Committee and
+the Standing Committee for public comment provided that the ten-year period would end on the
+date that the relevant trial begins. The Committee determined that the date that trial begins is the
+easiest to administer and the least amenable to manipulation, and that it is an appropriate date for
+assessing the credibility of a witness who will testify at that trial.
+The public comments and testimony on the proposed amendment to Rule 609(a)(1)(B)
+were uniformly positive. (The Committee received only one negative comment with respect to
+the proposed amendments to Rule 609 — regarding the choice of end date for subdivision (b) —
+which it considered and rejected.) Among others, the Federal Magistrate Judges Association, the
+American College of Trial Lawyers, the New York City Bar Association, the Federal Defender
+and Community Defender members of the Defender Services Advisory Group, and the National
+Association of Criminal Defense Lawyers expressed strong support for the amendment, stressing
+that it would be more faithful to Congress’s original intent in enacting the Rule than many court
+decisions interpreting the Rule. At a public hearing on January 15, 2026, Professor John Blume
+of Cornell Law School testified in favor of the proposed amendments, citing empirical evidence
+that a significant number of defendants were deterred from testifying by the threat of
+impeachment — including a number of defendants found guilty and subsequently exonerated.
+Notably, no member of the public expressed concern that the amendment to Rule 609(a)(1)(B)
+could operate to exclude convictions that should otherwise be admitted.
+At its Spring 2026 meeting, the Committee voted 7-2 to recommend final approval of the
+proposed amendments to Rule 609; the Department of Justice voted in favor. At its June 2026
+meeting, the Standing Committee unanimously voted to recommend the same. The amendments
+that were advanced to the Judicial Conference for approval read as follows:
+Rule 609. Impeachment by Evidence of a Criminal Conviction
+(a) In General. The following rules apply to attacking a witness’s character for
+truthfulness by evidence of a criminal conviction:
+(1) for a crime that, in the convicting jurisdiction, was punishable by death or by
+imprisonment for more than one year, the evidence:
+(A) must be admitted, subject to Rule 403, in a civil case or in a criminal case
+in which the witness is not a defendant; and
+(B) must be admitted in a criminal case in which the witness is a defendant, if
+the probative value of the evidence substantially outweighs its prejudicial effect to
+that defendant; and
+(2) for any crime regardless of the punishment, the evidence must be admitted if the
+court can readily determine that establishing the elements of the crime required
+proving—or the witness’s admitting—a dishonest act or false statement.
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 324 of 386
+[[page 6]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 5
+
+(b) Limit on Using the Evidence After 10 Years. This subdivision (b) applies if more
+than 10 years have passed since between the witness’s conviction or release from
+confinement for it, (whichever is later) and the date that the trial begins. Evidence of the
+conviction is admissible only if:
+(1) the probative value, supported by specific facts and circumstances, substantially
+outweighs its prejudicial effect; and
+(2) the proponent gives an adverse party reasonable written notice of the intent to
+use it so that the party has a fair opportunity to contest its use.
+Committee Note
+Rule 609(a)(1)(B) has been amended to provide that a non-falsity-based conviction
+should not be admissible to impeach a criminal defendant unless its probative value
+substantially outweighs the risk of unfair prejudice to the defendant. Congress allowed such
+impeachment with non-falsity-based convictions under Rule 609(a)(1), but imposed a
+reverse balancing test when the witness was the accused. That test is more protective so as
+not to infringe on the accused’s constitutional right to testify. The amendment underscores
+the importance of applying a protective balance. The amendment also makes the balancing
+test consistent with that in Rule 703. Courts are familiar with the formulation “substantially
+outweighs” as the same phrase is used throughout the rules of evidence to describe various
+balancing tests. Cf. Rule 403.
+If a conviction is inadmissible under this rule, it is inappropriate to allow a party, under
+Rule 608(b), to inquire into the specific instances of conduct underlying that conviction.
+Rule 608 permits impeachment only by specific acts that have not resulted in a criminal
+conviction. Evidence relating to impeachment by way of criminal conviction is treated
+exclusively under Rule 609.
+Nothing in this rule prohibits the use of convictions to impeach by way of contradiction.
+Such impeachment is governed by Rule 403. So for example, if the witness affirmatively
+testifies that he has never had anything to do with illegal drugs, a prior drug conviction may
+be admissible for purposes of contradiction even if not admissible under Rule 609. See
+United States v. Castillo, 181 F.3d 1129 (9th Cir. 1999) (unequivocal denial of involvement
+with drugs on direct examination warranted admission of the witness’s drug activity under
+Rule 403).
+A number of courts have, in a kind of compromise, admitted only the fact of a
+conviction to impeach a defendant in a criminal case. Thus the jury hears only that the
+defendant was convicted of a felony, not what the crime was. Absent agreement by the
+parties, that solution is problematic because convictions falling within Rule 609(a)(1) have
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 325 of 386
+[[page 7]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 6
+
+varying probative value, and admitting only the fact of conviction deprives the jury of the
+opportunity to properly weigh the conviction’s effect on the witness’s character for
+truthfulness.
+In addition, Rule 609(b) has been amended to set an endpoint by which the rule’s 10year period is to be measured. The lack of such an endpoint in the original rule has led
+courts to apply various endpoints, including the date of the charged offense, the date of
+indictment, the date of trial, and the date the witness testifies. The rule provides for the date
+that trial begins as the endpoint, as that is a clear and objective date and it is the time at
+which the factfinder begins to analyze the truthfulness of witnesses.
+****
+As this summary hopefully makes clear, the Committee did its homework on Rule 609
+and trod carefully. It did not reach out aggressively to amend the Rule, let alone do so absent
+evidence of problems worthy of a Rule amendment. The Committee repeatedly rejected
+proposals for drastic changes to the Rule (or abrogation). It responded to concerns from the
+public and ultimately landed on a modest proposal to address what the Committee concluded
+were problems on the ground, problems that the appellate process had not addressed and, for
+structural reasons, was unlikely to address. And it did so in a collaborative fashion that
+ultimately garnered the support of both the Department of Justice and the defense bar. In short,
+the process that produced the proposed amendment to Rule 609(a)(1)(B) was a model of
+rulemaking.
+2. The Executive Committee Members’ Stated Concerns and Efforts to Address
+Them
+In August 2026, members of the Executive Committee expressed concerns to Judge
+Dever and me regarding the proposed amendments. The concerns did not primarily relate to the
+rule text itself, but rather to sections of the Committee Note pertaining to the proposed
+amendment to Rule 609(a)(1)(B). Additionally, the Executive Committee members raised
+questions about the rationale for the amendment if the contested passages in the Note were
+adjusted or eliminated. 1 In light of the stated concerns, the Standing Committee withdrew its
+recommendation to the Judicial Conference for final approval, and the amendment was sent back
+to the Committee for further consideration.
+
+No concerns were expressed with respect to the proposed amendment to subdivision (b). If the proposed
+amendment to Rule 609(a)(1)(B) were not to proceed, however, it would beg the question of whether to proceed
+with the proposed amendment to subdivision (b) on its own. From the get go, the Committee has largely proceeded
+on the view that the issue with subdivision (b) is not necessarily substantial enough on its own to warrant
+amendment — but that it was worth fixing as long as the Committee was amending Rule 609(a)(1)(B).
+
+1
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 326 of 386
+[[page 8]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 7
+
+In a memorandum to the Committee in advance of the October 2026 meeting, the
+Reporter discussed the concerns expressed by Executive Committee members and proposed
+changes to the Committee Note to address them. The Reporter’s memorandum also included an
+updated review of the case law, showing that problematic rulings by district courts persisted.
+With the assistance of the Federal Judicial Center, the Reporter made an effort to review oral
+rulings as well as reported case law (because many judges rule on such questions orally rather
+than in written opinions) and found additional instances in which the district judge arguably
+misapplied the balancing test in admitting evidence of a prior conviction to impeach a testifying
+criminal defendant. (Again, the case law is summarized in an attachment to this Report.)
+In advance of the October 2026 meeting, the Committee also received four letters (which
+were formally logged as suggestions) emphatically urging it to stand by the proposed amendment
+to Rule 609(a)(1)(B) and send it back to the Standing Committee for final approval. The letters
+came from the National Association of Criminal Defense Lawyers (“NACDL”); the Federal and
+Community Defender and CJA Panel members of the Defender Services Advisory Group;
+Professor Bellin; and the Coalition for Prior Conviction Impeachment Reform, a group of twelve
+law professors (including Professor Bellin). On the merits, the letters largely repeated arguments
+that had been advanced for amendment of the Rule over the course of the Committee’s years of
+consideration: that courts routinely misapply the current balancing test, admitting convictions
+that are multiple, inflammatory, or similar to the charged offense; that the threat of impeachment
+keeps defendants, including innocent ones, off the stand and pushes them toward pleas; and that
+the rule compounds racial disparities. All of the letters also expressed a concern that abandoning
+the proposed amendments after years of public deliberation and consideration would undermine
+confidence in the rulemaking process.
+At the October 2026 meeting, the Committee discussed the Executive Committee
+members’ concerns and made a handful of changes to the Committee Note to address them. The
+following is a summary of the Executive Committee members’ concerns and either how the
+Committee attempted to address them or why the Committee concluded they did not warrant
+changing course with respect to the proposed amendments.
+Reference to a “Reverse Balancing Test” in the Committee Note. The first concern
+expressed was about the Note’s reference to the current Rule 609(a)(1)(B) balancing test as a
+“reverse” balancing test. (That language had been added at the request of the Department of
+Justice as part of the original compromise that allowed the Department to vote for the
+amendment.) Members of the Executive Committee suggested that the current rule provides an
+even balancing test because the probative value need only “outweigh” the prejudicial effect of
+the conviction. The Committee decided to remove that language from the Committee Note to
+address the concern.
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 327 of 386
+[[page 9]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 8
+
+Reference to the Defendant’s Constitutional Right to Testify. The second concern
+expressed was about language in the Committee Note stating that Rule 609(a)(1)(B)’s balancing
+test “is more protective so as not to infringe on the accused’s constitutional right to testify.”
+Members of the Executive Committee argued that the Supreme Court has not held that
+impeachment by prior felony conviction infringes on a constitutional right to testify. To avoid
+the possibility of such a misinterpretation, the Committee opted to address the concern by
+substituting the following language for the language at issue: “Congress allowed impeachment
+with non-falsity-based convictions under Rule 609(a)(1), but it limited such impeachment when
+the witness is the accused.”
+The Paragraph in the Note About Sanitizing Convictions. Executive Committee
+members took exception to a paragraph in the Committee Note that cautioned courts about
+admitting only the fact of conviction and not letting the jury know the nature or details of the
+conviction. While the Committee is concerned about that practice (because it deprives the jury of
+the means to evaluate the probative value of the conviction), the Committee acknowledged that
+the paragraph was not necessarily tethered to the text of the rule amendment and agreed to
+accommodate the concerns of the Executive Committee members by deleting the paragraph.
+Is There Any Justification Left? Members of the Executive Committee raised the
+question of whether, if the Committee Note were amended to address the above three concerns,
+there would be anything left in the Note to explain or justify the proposed rule change. In
+response to this concern, the Committee opted to add language to the Note to explain that the
+change is necessary because courts have misapplied the existing rule to admit, often without
+much analysis, convictions that are unduly prejudicial because they are too similar to the crime
+charged or otherwise inflammatory. The Committee strongly believes, as stated in my last Report
+to the Standing Committee, that a slightly more protective balancing test will help to prevent
+these abuses, as Congress intended. (More on that below.) The new language provides as
+follows:
+Despite congressional intent to limit the admissibility of such convictions, courts
+have sometimes misapplied the test to admit convictions that are unduly prejudicial —
+such as prior convictions that are too factually similar to the charged crimes.
+Additionally, that misapplication is not likely to be remedied through the normal
+appellate process because the Supreme Court has held that an accused must take the stand
+in order to challenge an adverse ruling on appeal. See Luce v. United States, 469 U.S. 38
+(1984). The Committee has determined that adding “substantially” to the rule will help
+ensure that courts will not improperly admit convictions that are unduly prejudicial.
+Trial Court Errors Should Be Corrected on Appeal. Members of the Executive
+Committee also raised concerns about whether rule amendments should be used to correct courts
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 328 of 386
+[[page 10]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 9
+
+that are applying the existing rule incorrectly. Relatedly, they suggested that the remedy for
+misapplication of Rule 609(a)(1)(B) is appellate review, not rulemaking.
+In the Committee’s view, that concern does not justify inaction for several reasons. First,
+the Committee has in fact used rulemaking to address situations where courts are arguably
+getting the Rules wrong. For example, that was the reason for the 2023 amendment to Rule 702,
+as the Committee Note made explicit. Change was required because “many courts” had endorsed
+an “incorrect application of Rules 702 and 104(a).”
+Second, other advisory committees have proposed amendments that are intended to
+correct misapplications by the courts. For example, the proposed amendment to Civil Rule 45 is
+intended to correct what the Civil Rules Advisory Committee believes is an incorrect
+interpretation of the existing rule by the Ninth Circuit.
+Third, and relatedly, rulemaking is a valuable and fair means to address problematic
+applications of the Rules by some courts. An amended rule applies to all courts, while
+alternatives like judicial training are particularized and spotty. And because it is done through a
+deliberative process that takes account of all viewpoints, rulemaking is the fairest and most
+efficient way to assure that all courts will correctly apply the rules.
+Fourth, while appellate decision-making is one means of addressing misinterpretation of
+an existing Rule, there are reasons specific to Rule 609 that suggest it is likely to be inadequate
+to the task here. That is because appellate review of trial court Rule 609 decisions admitting prior
+convictions of defendants has been curtailed by Luce v. United States, 469 U.S. 38 (1984), under
+which appellate review is possible only if the defendant actually takes the stand to be impeached.
+As the Committee has recognized, a district court’s Rule 609 determinations are essentially free
+from review. And even when they are reviewed, the abuse-of-discretion standard means they are
+rarely corrected, as demonstrated in appellate decisions set forth in the attached case digest
+(some of which reflect problematic analyses of their own) and the Reporter’s prior memoranda.
+These reasons may explain why the problematic applications of Rule 609(a)(1)(B) by
+district courts have persisted for over five decades. Put differently, the empirical evidence
+indicates that appellate review, such as it is, is not likely to address the Committee’s concerns.
+Congressional Intent. Finally, and more substantively, members of the Executive
+Committee raised a concern that adding “substantially” would be contrary to the intent of
+Congress, which enacted the Rule in 1975. But the Rules Enabling Act contemplates amendment
+of the Rules (and, needless to say, permits Congress to override the Committees). Additionally,
+the Committee remains convinced that the amendment actually promotes the original
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 329 of 386
+[[page 11]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 10
+
+congressional intent because it is a corrective that will restore the special protection for criminal
+defendants that Congress intended when it adopted Rule 609(a)(1)(B).
+At the outset, the Rules Committees have not previously taken the view that Rule 609 (or
+any other Rule of Evidence) is inviolate merely because it was adopted by Congress in 1975.
+Indeed, Rule 609 has already been substantively amended twice. First, it was amended in 1990,
+after the Supreme Court held in Green v. Bock Laundry Machine Co., 490 U.S. 504 (1989), that
+the rule, as enacted by Congress, was nonsensical as applied in civil cases. (In other words, the
+compromise in Congress actually led in at least one respect to an absurd result.) That amendment
+was necessary to conform the Rule to congressional intent to provide special protection only to
+criminal defendants. Second, the rule was further amended in 2006 to prevent an interpretation
+under which a court could find a conviction automatically admissible under Rule 609(a)(2), even
+if it was not for a crime of dishonesty or false statement, if the court found that the witness lied
+to commit the crime. The Committee determined that applying Rule 609(a)(2) in a narrower
+fashion was consistent with the intent of Congress, i.e., that the automatic admissibility provision
+of Rule 609(a)(2) should be the exception and not the rule. See the Committee Note to the 2006
+amendment (“The amendment is meant to give effect to the legislative intent to limit the
+convictions that are to be automatically admitted under subdivision (a)(2).”).
+Nor is Rule 609 the only Rule adopted by Congress that has been amended to address
+problems on the ground. For example, the recent amendment to Rule 801(d)(1)(A) (to make prior
+inconsistent statements by a testifying witness admissible for their truth even if they were not
+made under penalty of perjury at a formal proceeding), which took effect on December 1, 2026,
+was adopted even though it altered the balance that Congress originally struck. This history —
+including the two amendments to Rule 609 itself — illustrates that the Rules Committees have
+not treated Congress’s decisions in 1975 as frozen in amber. Instead, the Committees have, with
+due deference to Congress’s decisions, used the statutory authority granted by Congress to
+improve the Rules of Evidence when empirical evidence has called for it.
+The case for amendment is even stronger when subsequent developments reveal that
+Congress’s own goals are not being fulfilled by the language it chose. In the Committee’s view,
+that is the case with respect to Rule 609(a)(1)(B). On the intent side, there is no doubt that
+Congress intended to provide special protection for criminal defendants in Rule 609(a)(1)(B).
+That is evident from the plain language of the rule itself. For ordinary witnesses, a conviction is
+excluded when the danger of “unfair” prejudice “substantially outweighs” its probative value,
+Fed. R. Evid. 403, 609(a)(1)(A); by contrast, for criminal defendants — and criminal defendants
+alone — a conviction is excluded when the “prejudicial effect” merely “outweighs” its probative
+value, Fed. R. Evid. 609(a)(1)(B). That is, on its face, the balancing test in the rule is more
+protective of testifying criminal defendants than the Rule 403 test that applies to every other
+witness (including witnesses proffered by a criminal defendant).
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 330 of 386
+[[page 12]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 11
+
+Congress’s evident intent to provide unique protections to criminal defendants was also
+recognized by the Supreme Court in Green, when it stated that Congress “intended that only the
+accused . . . should be protected from unfair prejudice by the balance set out in Rule 609(a)(1).”
+490 U.S. at 524. 2 When amending the Rule a year later in response to Green, the Committee
+itself made a point of remarking (in the Committee Note) that the change did “not disturb the
+special balancing test for the criminal defendant who chooses to testify. Thus, the rule recognizes
+that, in virtually every case in which prior convictions are used to impeach the testifying
+defendant, the defendant faces a unique risk of prejudice — i.e., the danger that convictions . . .
+will be misused by a jury as propensity evidence despite their introduction solely for
+impeachment purposes.”
+Meanwhile, the Committee’s research (summarized in the attached case digest) reveals
+that many courts are not honoring Congress’s intent to provide special protections to criminal
+defendants because they are admitting prior convictions that are similar to the charged offense or
+otherwise prejudicial. In the Committee’s view, therefore, the proposed amendment is consistent
+with the original intent of Congress. That is, the amendment, through its slightly more protective
+balancing test, would promote Congress’s intent, which was to provide more protection to
+criminal defendants so that they would not be unduly deterred from exercising their right to
+testify. The Committee believes that the change to the applicable balancing test, albeit modest,
+would encourage courts to more carefully assess the probative value and prejudicial effect of
+convictions that are similar or identical to the crime charged, or that are otherwise inflammatory
+or less probative because they involve acts of violence.
+3. The Committee’s Revised Recommendation — for Final Approval
+By a 7-2 vote (the same margin as in the Spring, although the Department of Justice
+changed its vote), the Committee recommended final approval of the proposed amendments to
+Rule 609, with the modifications discussed above to the Committee Note to address the
+concerns expressed by members of the Executive Committee. 3 In the Committee’s view, the
+In support of that conclusion, the Green Court painstakingly reviewed the legislative history of Rule 609.
+The Committee has done so as well, as set forth in the Reporter’s memoranda. But even without looking at that
+history, only one conclusion can be drawn from the Rule itself: criminal defendants are intentionally provided a
+more protective balancing test than that applicable to every other witness.
+2
+
+Just days before the vote, I was invited to meet with a senior member of the Office of the Deputy Attorney
+General with responsibility for the Department of Justice’s work on the Committee to discuss the Department’s
+position on the issue. He explicitly represented to me that, if the Committee Note were not materially changed, the
+Department would maintain its support of the proposed amendments. Thereafter, the Department indicated that it
+would not support the proposed amendments in any form. It is not clear why the Department’s position changed in a
+matter of days.
+
+3
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 331 of 386
+[[page 13]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 12
+
+proposed changes adequately address those concerns. Further, there is nothing in the six months
+since the proposed amendments were approved unanimously by the Standing Committee that
+would justify a reversal of position. To the contrary, the case for amendment is arguably
+stronger, given the public scrutiny that the proposal has now received (as reflected in the letters
+sent to the Committee before its October 2026 meeting and press coverage of that meeting) and
+additional data that courts are admitting convictions under Rule 609(a)(1) that are unduly
+prejudicial. The evidence of such misapplication is summarized in the attached digest, which
+includes not only reported cases, but also a review of approximately 100 trial transcripts
+identified with the assistance of the Federal Judicial Center and the Federal Public Defenders,
+and a survey conducted by the Ohio State University College of Law in 2018.
+Accordingly, the Committee recommends that the Standing Committee approve the
+proposed amendments and send them to the Judicial Conference for final approval. The
+following are the proposed amendments, with the revised version of the Committee Note
+blacklined to show the changes that were approved by the Committee at its October 2026
+meeting. (A clean copy is attached to this Report.) Because the only changes since the
+Standing Committee’s approval in June 2026 are to the Committee Note — i.e., the proposed
+Rule amendments themselves remain unchanged — the Committee believes that republication
+is unnecessary.
+Rule 609. Impeachment by Evidence of a Criminal Conviction
+(a) In General. The following rules apply to attacking a witness’s character for
+truthfulness by evidence of a criminal conviction:
+(1) for a crime that, in the convicting jurisdiction, was punishable by death or by
+imprisonment for more than one year, the evidence:
+(A) must be admitted, subject to Rule 403, in a civil case or in a criminal case
+in which the witness is not a defendant; and
+(B) must be admitted in a criminal case in which the witness is a defendant, if
+the probative value of the evidence substantially outweighs its prejudicial effect to
+that defendant; and
+(2) for any crime regardless of the punishment, the evidence must be admitted if the
+court can readily determine that establishing the elements of the crime required
+proving—or the witness’s admitting—a dishonest act or false statement.
+(b) Limit on Using the Evidence After 10 Years. This subdivision (b) applies if more
+than 10 years have passed since between the witness’s conviction or release from
+confinement for it, (whichever is later) and the date that the trial begins. Evidence of the
+conviction is admissible only if:
+(1) the probative value, supported by specific facts and circumstances, substantially
+outweighs its prejudicial effect; and
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 332 of 386
+[[page 14]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 13
+
+(2) the proponent gives an adverse party reasonable written notice of the intent to
+use it so that the party has a fair opportunity to contest its use.
+Committee Note
+Rule 609(a)(1)(B) has been amended to provide that a non-falsity-based conviction
+should not be admissible to impeach a criminal defendant unless its probative value
+substantially outweighs the risk of unfair prejudice to the defendant. Congress allowed
+impeachment with non-falsity-based convictions under Rule 609(a)(1), but it limited such
+impeachment when the witness is the accused.
+Despite congressional intent to limit the admissibility of such convictions, courts have
+sometimes misapplied the test to admit convictions that are unduly prejudicial — such as
+prior convictions that are too factually similar to the charged crimes. Additionally, that
+misapplication is not likely to be remedied through the normal appellate process because the
+Supreme Court has held that an accused must take the stand in order to challenge an adverse
+ruling on appeal. See Luce v. United States, 469 U.S. 38 (1984). The Committee has
+determined that adding “substantially” to the rule will help ensure that courts will not
+improperly admit convictions that are unduly prejudicial.
+The Rule retains automatic admissibility for those convictions that are the most
+probative, i.e., those that required proof that the witness engaged in a dishonest act or false
+statement.
+Congress allowed such impeachment with non-falsity-based convictions under Rule
+609(a)(1), but imposed a reverse balancing test when the witness was the accused. That test
+is more protective so as not to infringe on the accused’s constitutional right to testify. The
+amendment underscores the importance of applying a protective balance. The amendment
+also makes the balancing test consistent with that in Rule 703. Courts are familiar with the
+formulation “substantially outweighs” as the same phrase is used throughout the rules of
+evidence to describe various balancing tests. Cf., Rule 403.
+If a conviction is inadmissible under this rule, it is inappropriate to allow a party, under
+Rule 608(b), to inquire into the specific instances of conduct underlying that conviction.
+Rule 608 permits impeachment only by by only specific acts that have not resulted in a
+criminal conviction. Evidence relating to impeachment by way of criminal conviction is
+treated exclusively under Rule 609.
+Nothing in this rule prohibits the use of convictions to impeach by way of contradiction.
+Such impeachment is governed by Rule 403. So for example, if the witness affirmatively
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 333 of 386
+[[page 15]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 14
+
+testifies that he has never had anything to do with illegal drugs, a prior drug conviction may
+be admissible for purposes of contradiction even if not admissible under Rule 609. See
+United States v. Castillo, 181 F.3d 1129 (9th Cir. 1999) (unequivocal denial of involvement
+with drugs on direct examination warranted admission of the witness’s drug activity under
+Rule 403).
+A number of courts have, in a kind of compromise, admitted only the fact of a
+conviction to impeach a defendant in a criminal case. Thus the jury hears only that the
+defendant was convicted of a felony, not what the crime was. Absent agreement by the
+parties, that solution is problematic because convictions falling within Rule 609(a)(1) have
+varying probative value, and admitting only the fact of conviction deprives the jury of the
+opportunity to properly weigh the conviction’s effect on the witness’s character for
+truthfulness.
+In addition, Rule 609(b) has been amended to set an endpoint by which the rule’s 10year period is to be measured. The lack of such an endpoint in the original rule has led
+courts to apply various endpoints, including the date of the charged offense, the date of
+indictment, the date of trial, and the date the witness testifies. The rule provides for the date
+that trial begins as the endpoint, as that is a clear and objective date and it is the time at
+which the factfinder begins to analyze the truthfulness of witnesses.
+
+III. Information Items
+A. Admitting Evidence Produced by Artificial Intelligence
+For the past four years, the Committee has been researching and investigating whether
+the existing Evidence Rules are sufficient to assure that evidence created by AI will be properly
+regulated for reliability and authenticity. The Committee has determined that AI raises two
+evidentiary challenges: (1) an offer of evidence that is an acknowledged product of AI, such as
+machine learning, that would be subject to Rule 702 if propounded by an expert witness; and (2)
+an offer of evidence that is not authentic because it is a difficult-to-detect deepfake.
+1. Acknowledged AI — Proposed Rule 707
+The concern with respect to the acknowledged use of AI (such as a machine-learning
+program that compares two works of art to determine similarity) is that it might be unreliable,
+and yet the unreliability will be buried in the program and difficult to detect. The hearsay rule is
+likely to be inapplicable because the solution to hearsay is cross-examination, and an AI process
+cannot be cross-examined. The Committee has determined that the reliability issues attendant to
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 334 of 386
+[[page 16]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 15
+
+AI are akin to those raised by experts under Rule 702. Indeed, Rule 702 is applicable to AI if it is
+used by a testifying expert to reach her conclusion. But Rule 702 is not applicable if the AI
+output is admitted without any expert testimony — either directly or by way of a lay witness
+(such as where facial recognition testimony is proffered by a person who merely “pressed the
+button” and has no idea how the system works). And there is no rule of evidence that operates
+across the board to exclude evidence on grounds that it is unreliable.
+After extensive study and discussion, the Committee has determined that a new rule of
+evidence may be appropriate to regulate the admissibility of a product of AI that is introduced
+without the testimony of any expert. The Committee concluded that amending Rule 702 itself
+would not be workable, for two reasons: (1) that Rule was just amended in 2023; and (2) it is a
+rule of general applicability, and a separate subdivision dealing with AI would be inappropriately
+specific and difficult to draft. The Committee’s solution was to draft a new Rule 707 providing
+that if “machine-generated” evidence is introduced without an expert witness, and it would be
+considered expert testimony if presented by a witness, then the standards of Rule 702(a)-(d) are
+applicable to that output.
+Proposed Rule 707 was released for public comment in August 2025. The public
+comment on the proposal was mixed. Some commentators were of the view that there is
+insufficient evidence of a problem to warrant a new rule at this time. Others, such as the ACLU
+and the New York City Bar Association, agreed that an amendment is warranted because the
+problem of AI being presented without expert testimony is occurring today, especially in
+criminal cases. Various commentators provided feedback on specific aspects of the proposed
+Rule. Most, for example, thought that the term “machine-generated” was overbroad.
+The Committee reviewed all of the public comments and considered several alternative
+redrafts of Rule 707 prepared by the Reporter. Committee members preferred a draft that
+provided a presumption that an expert foundation was required, but also allowed for the
+possibility that other evidence might show that the AI is reliable. The draft rule and proposed
+Committee Note provide as follows:
+Rule 707. Evidence Produced by Artificial Intelligence and Presented at Trial Without
+an Expert
+(a) General Rules. If evidence is a product of artificial intelligence and is offered
+without an expert witness, but would be subject to Rule 702 if testified to by a witness, the
+proponent must establish that the evidence:
+(1) will help the trier of fact;
+(2) is based on sufficient facts or data;
+(3) is the product of reliable principles and methods; and
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 335 of 386
+[[page 17]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 16
+
+(4) reflects a reliable application of the principles and methods to the facts of the
+case.
+(b) Establishing Admissibility. Admissibility under this rule ordinarily requires the
+proponent to provide an expert to explain how the system of artificial intelligence reliably
+produced the evidence; but in exceptional circumstances, the court may rely upon other
+proof to find that the output satisfies the requirements of (a)(2)-(4).
+(c) Notice. The evidence is admissible only if the proponent gives an adverse party
+reasonable notice of the intent to offer the evidence — so that the party has a fair
+opportunity to meet it.
+(d) Judicial Notice. This rule does not apply to facts that may be judicially noticed
+under Rule 201.
+(e) Definition. In this rule, “artificial intelligence” means a machine-based system that
+can make predictions or provide analysis, recommendations or decisions influencing real or
+virtual environments.
+Committee Note
+The admissibility of evidence generated by artificial intelligence (AI) raises questions
+about reliability. AI involves the use of a computer-based process or system to make
+predictions or draw inferences from existing data. The concerns about the reliability of that
+process are akin to the reliability concerns about expert witnesses. Problems include using
+the process for purposes that were not intended (function creep); analytical error or
+incompleteness; inaccuracy or bias built into the underlying data or formulas; and lack of
+interpretability of the machine’s process. Where a testifying expert relies on AI, the validity
+of that reliance will be scrutinized under the reliability requirements of Rule 702. But if AI
+is proffered without the accompaniment of a human expert (for example through a witness
+who applied the program but knows little or nothing about its reliability), Rule 702 is not
+obviously applicable. Yet it cannot be that a proponent can evade the reliability
+requirements of Rule 702 by offering AI output directly or through a lay witness, where the
+output would be subject to Rule 702 if rendered as an opinion by a human expert. Therefore,
+new Rule 707 provides that if AI is offered without the accompaniment of an expert, and
+where the output would be treated as expert testimony if coming from a human expert, its
+admissibility is subject to requirements that are the same as imposed by Rule 702.
+The rule applies when AI-generated evidence is entered directly, but also when it is
+accompanied by lay testimony. For example, the technician who enters a question and prints
+out the answer might have no expertise on the validity of the output. Rule 707 would require
+the proponent to make the same kind of showing of reliability as would be required when an
+expert testifies on the basis of AI-generated information.
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 336 of 386
+[[page 18]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 17
+
+If the AI output is the equivalent of expert testimony, it is not enough that it is selfauthenticated under Rule 902(13). That rule covers authenticity, but does not assure
+reliability under the preponderance of the evidence standard applicable to expert testimony
+— and of course applicable under Rule 707. See Adv. Comm. Note to Rule 902(13) (noting
+certification authenticating computer output “does not preclude an objection that the
+information produced is unreliable”).
+This rule is not intended to encourage parties to opt for AI evidence over live expert
+witnesses. Indeed the point of this rule is to provide reliability-based protections when a
+party chooses to proffer AI evidence instead of a live expert. These reliability standards will
+ordinarily be impossible to meet without presenting an expert. It is possible, however, that
+the proponent can establish the requirements of the rule through other evidence, such as
+convincing validation tests and objective studies indicating a low rate of error.
+It is anticipated that a Rule 707 analysis will usually involve the following, among other
+things:
+•
+
+Considering whether the inputs into the process are sufficient for purposes of
+ensuring the validity of the resulting output. For example, the court should consider
+whether the training data for an AI process is sufficiently representative to render an
+accurate output for the population involved in the case at hand.
+
+•
+
+Considering whether the process has been validated in circumstances sufficiently
+similar to the case at hand.
+
+•
+
+Reviewing information about what records the system keeps, what is deleted, and
+whether the output can be reproduced or audited.
+
+•
+
+Considering whether the process or system has been subject to evaluation by entities
+independent of the developer, and whether the opponent and independent evaluators
+have access to the system, e.g., through meaningfully available research licenses.
+
+•
+
+Considering whether the opponent has received sufficient information about how and
+why the process works, including information analogous to that which would be
+disclosed if the conclusion were that of a human expert.
+
+An AI process can sometimes develop in such a way that nobody is able to explain how
+the system has reached a result, because the machine has developed the ability to program
+itself. If the process cannot be explained then the court should in most cases find that the
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 337 of 386
+[[page 19]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 18
+
+proponent has not established more likely than not that the methodology is reliable. As with
+experience-based testimony, the proponent is required to show how the methodology leads
+to a reliable conclusion. See Committee Note to the 2000 amendment to Rule 702 (“If the
+witness is relying solely or primarily on experience, then the witness must explain how that
+experience leads to the conclusion reached, why that experience is a sufficient basis for the
+opinion, and how that experience is reliably applied to the facts.”). That said, the proponent
+of AI output may overcome the problem of inexplicability by showing through an expert
+how the machine got trained and establishing, for example through validation studies, that
+the process leads to a low rate of error.
+Rule 901(b)(9)’s requirement that the process or system “produces an accurate result” is
+subsumed by the reliability requirements that must be established by a preponderance of the
+evidence under Rule 702 or 707. Given the fact that the threshold requirement for
+authenticity is significantly lower than that for reliability, it follows that if machinegenerated evidence is qualified under Rule 702 or 707, then it automatically satisfies the
+lesser requirements of Rule 901(b)(9). In contrast, satisfying Rule 901(b)(9) does not suffice
+for admissibility.
+Under this rule, AI-generated output will be regulated pre-trial by the court in
+essentially the same way as expert testimony. But there may well be a difference at trial
+when AI evidence is found by the court to be admissible under this rule, because while an
+expert is ordinarily required to provide the foundation for admissibility, it would be possible
+for a proponent to offer that evidence at trial without an expert. A human expert can be
+cross-examined, and the jury will be able to weigh the expert’s testimony accordingly. But it
+may be more difficult to attack the weight of AI output. The opponent may be able to
+introduce reports and data, as well as expert testimony, to undermine the output. Or the
+opponent might be able to impeach the conclusion by showing prior inconsistencies or
+specific contradiction, akin to Rule 806. But in the end, the inability to cross-examine is a
+concern. Accordingly, the court should consider providing a limiting instruction that
+machine-generated evidence is subject to error and that evidence should not be assumed to
+be reliable simply because it was produced by a machine.
+The rule provides for pre-trial notice, as it is important that the significant reliability
+issues attendant to AI evidence be handled before the trial. The notice provision is
+intentionally flexible. See the notice provisions in Rules 404(b) and 807. The proponent of
+AI evidence must also consult the Federal Rules of Civil and Criminal Procedure to
+determine pretrial obligations.
+Rule 707(d) specifically provides that the rule is not applicable if the reliability of an AI
+process is subject to judicial notice.
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 338 of 386
+[[page 20]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 19
+
+The definition of “artificial intelligence” in Rule 707 is taken from the National
+Artificial Intelligence Initiative Act of 2020 (116 Pub. L. 283 (2021)). That Act also notes
+that “[a]rtificial intelligence systems use machine and human-based inputs to—(A) perceive
+real and virtual environments; (B) abstract such perceptions into models through analysis in
+an automated manner; and (C) use model inference to formulate options for information or
+action.” This further elaboration by Congress should be considered in determining whether
+proffered computer-based information is subject to this rule.
+****
+At the suggestion of Judge Dever, the Committee convened a panel of seven experts on
+AI and evidence on the morning of the meeting. The panel addressed a number of difficult
+issues, including:
+•
+•
+•
+•
+
+whether there is a gap in the rules for AI-generated evidence presented without an expert
+and, if so, whether a new rule is necessary;
+the challenge of determining whether an AI system reaches reliable results;
+whether and how an AI system could be validated without the testimony of an expert; and
+how to properly define “artificial intelligence” — or whether the scope of the rule should
+be shaped in some other way, such as to cover “computer-based” evidence.
+
+In part based on the information gleaned from the panel, the Committee ultimately decided to
+form an AI subcommittee, to be chaired by Judge John Lee, to consider whether a rule
+amendment is warranted and to work on the draft Rule 707.
+2. Unacknowledged Use of AI: Deepfakes
+As a matter of evidence, deepfakes raise a problem of authenticity, which traditionally is
+governed by a low standard of admissibility under Rule 901(a): evidence sufficient to support a
+finding that the item is what the proponent says it is.
+The Committee remains uncertain about whether an amendment to Rule 901 to address
+deepfakes is warranted. This is because, despite extensive commentary on the subject, courts
+have only rarely had to address the possibility of deepfakes. That said, the Committee has
+developed rule language that could be employed to assist courts in reviewing deepfake claims in
+the event that the Committee concludes that the existing rules are not adequate. The working
+draft is based on two agreed-upon principles. The first is that an opponent should not have the
+right to an inquiry into whether an item is a deepfake merely by claiming that it is a deepfake.
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 339 of 386
+[[page 21]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 20
+
+Some initial showing of a reason to think the item is a deepfake should be required. The second
+principle is that, if the opponent does make an evidentiary showing that the item may be a
+deepfake, then the proponent must prove authenticity under a higher evidentiary standard than
+the prima facie standard ordinarily applied under Rule 901. Mindful that technology develops
+quickly and the rulemaking process is slow, the Committee’s objective is to fine-tune a possible
+amendment to hold in abeyance until such time as it concludes an amendment is warranted, at
+which point the rule would be ready to go without delay.
+It should be noted that the Committee’s draft Rule 901(c) is having some effect at the
+state level. Montana has developed a rule based on the Rule 901(c) two-step process and has put
+it out for public comment. The Committee’s draft Rule 901(c) has been cited in a dissenting
+opinion of the New York Court of Appeals and in an opinion of the Iowa Supreme Court.
+The working draft of a new Rule 901(c), to address deepfakes, provides as follows:
+Rule 901(c). Potentially Fabricated Evidence Created by Generative Artificial
+Intelligence.
+(1) Showing Required to Warrant an Inquiry into Fabrication. If a party challenges
+the authenticity of an item of evidence on the ground that it has been fabricated, in whole or
+in part, by generative artificial intelligence, the party must present evidence sufficient to
+support a finding of fabrication to warrant an inquiry by the court.
+(2) Showing Then Required by the Proponent. If the opponent makes that showing, the
+item of evidence is admissible only if the proponent demonstrates to the court that it is more
+likely than not authentic.
+(3) Applicability. This rule applies to items offered under either Rule 901 or 902.
+(4) Notice. Unless the court orders otherwise, a party claiming that an item is fabricated
+in whole or part by generative artificial intelligence must provide reasonable pretrial notice
+to all opposing parties of the intent to present evidence of fabrication, so that the opposing
+parties have a reasonable opportunity to respond to that evidence before trial.
+(5) Definitions. In this rule, “generative artificial intelligence” means a computer
+system that emulates the structure and characteristics of input data in order to create derived
+synthetic content, including images, video, audio, text, and other digital content.
+Committee Note
+This new subdivision is intended to set forth guidance and standards when an opponent
+alleges that a proffered item of evidence is a “deepfake” — i.e., that it is an inauthentic item
+prepared by software programs using generative artificial intelligence.
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 340 of 386
+[[page 22]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 21
+
+The rule sets out a two-step process for regulating claims of deepfakes. First, the
+opponent must set forth enough information for a reasonable person to find that the item has
+been fabricated in whole or part by the use of generative artificial intelligence. Thus, a broad
+claim of “deepfake” is not enough to put the court and the proponent to the time and expense
+of showing that the item has not been manipulated by generative artificial intelligence. A
+proponent should not in the first instance be required to show that every video or audio it
+proffers is not a deepfake. Second, if the opponent has shown enough to merit the inquiry,
+the proponent must then show to the court that the item is more likely than not authentic.
+While that Rule 104(a) standard is higher than what is ordinarily required for a showing of
+authenticity, it is justified because any member of the public now has the capacity to make a
+deepfake, with little effort and expense, and deepfakes have become more difficult to detect
+by jurors. It is therefore reasonable for the court to require a showing, by a preponderance of
+the evidence, that the item is not a deepfake, once the opponent has met its burden of going
+forward.
+If the opponent satisfies its burden of going forward, the proponent will not establish
+authenticity simply by satisfying one of the illustrations of authenticity set forth in Rule
+901(b). Rule 901(b) sets forth illustrations that “establish” the authenticity requirement —
+but that is in the context of the lower standard of proof set forth in Rule 901(a). So for
+example, testimony of a witness with knowledge (Rule 901(b)(1)) will provide evidence
+sufficient to support a finding that the item is authentic under Rule 901(a). But that
+knowledge will not ordinarily prove more likely than not that the item is authentic,
+especially given the opponent’s submission showing some likelihood of a deepfake.
+Requiring a stronger showing of authenticity is justified for the very reason that a person
+with “knowledge” may well think that the item is genuine when in fact it is a deepfake.
+This amendment covers specific proffered items as to which the opponent has presented
+a sufficient foundation of fabrication. It does not directly address another possible
+consequence — that because of the background risk of deepfakes, juries might be led to
+think that no evidence can be trusted. This phenomenon has been called the “liar’s
+dividend.” But rules are in place to combat claims that “you can’t believe anything you see.”
+To the extent evidence of such a broad point is proffered, it is subject to exclusion under
+Rule 403 for being distracting and confusing in the absence of the necessary foundation. See
+United States v. Peterson, 945 F.3d 144, 157 (4th Cir. 2019) (finding that a demonstration of
+how easy it is to fake a text was properly excluded under Rule 403; the proposed
+demonstration “was an attempt to prejudice the jury—an attempt to confuse it by throwing
+the veracity of text message screenshots writ large into doubt, without any effort to identify
+a connection to Peterson’s case.”). And to the extent the point is expressed by lawyers in
+argument, it is subject to the court’s inherent authority to regulate lawyer argument that is
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 341 of 386
+[[page 23]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 22
+
+made without foundation in the evidence. See Lee v. City of Troy, 339 F.R.D. 346, 367–68
+(N.D.N.Y. 2021) (reversing the judgment for the defendant after defense counsel argued,
+without any basis, that the plaintiff’s videos were “manufactured” and stating that “attorneys
+may not make comments to the jury that are so inflammatory or so unsupported by the
+record as to affect the integrity of the trial.”).
+The requirements of the rule apply to authentication under either Rule 901 or 902. The
+risk of deepfakes extends to many of the items designated in Rule 902 as self-authenticating
+— most obviously newspapers and publications.
+The rule requires that an opponent pressing a deepfake argument must provide pretrial
+notice of the intent to present evidence of fabrication, so that the proponent of the item has a
+reasonable opportunity to respond. The purpose of the notice requirement is to assure that
+deepfake arguments under Rule 901 are resolved, if possible, before trial. The rule does not
+set forth specific time periods because the deepfake issue is likely to arise in different
+contexts, and the appropriate notice that a party with a deepfake argument must provide may
+well depend on whether it is a civil or criminal case and on whether the item of evidence is
+offered for impeachment. The rule provides that a court might excuse the lack of pretrial
+notice, as there may arise situations in which the opponent discovers that an item may be a
+deepfake after the trial has begun.
+The term “generative artificial intelligence” applied in this rule is derived from
+Executive Order 14110 (Oct. 30, 2023).
+****
+At the suggestion of Judge Dever, the Committee convened a second panel of experts that
+morning to discuss deepfakes. The panel addressed a number of difficult issues, including:
+•
+•
+•
+•
+•
+
+•
+
+whether deepfakes are detectable;
+how to determine provenance when an item is challenged as a deepfake;
+whether experts will always be required in a dispute over deepfakes;
+whether the coverage of the rule should be expanded beyond items prepared with
+generative AI, perhaps to all instances of alleged fakery;
+whether the Committee Note should set forth a list of factors that would be pertinent to
+whether an opponent has satisfied its burden of going forward in a deepfake challenge;
+and
+whether it is likely that deepfakes will swamp the courts in the next few years.
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 342 of 386
+[[page 24]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 23
+
+In part based on the information gleaned from the panel, the Committee ultimately decided to
+commit the issue to the AI subcommittee, chaired by Judge John Lee.
+
+B. Proposed Amendment to Rule 902(1) — Released for Public Comment
+Before its Fall 2024 meeting, Judge Gregory Frizzell asked the Committee to consider
+whether federally recognized Indian tribes should be added to Rule 902(1), which provides that
+domestic public records that are sealed and signed are self-authenticating. Because Rule 902(1)
+does not list Indian tribes, the government must use other means to authenticate records offered
+to prove a defendant’s (or a victim’s) Indian status in federal prosecutions brought for crimes
+occurring in Indian country.
+The Committee sought and received input from Indian Tribes and Nations, as well as
+from the Department of Justice and the Federal Defenders. The Tribes and Nations that did
+weigh in strongly supported the change, on the ground that it would recognize the dignity and
+sovereignty of Indian tribes and nations and would avoid the burden and expense of tribal
+officials traveling long distances to qualify tribal records. The Federal Defenders’ position is that
+it is relatively simple to qualify a tribal record through a certification under Rule 902(11)
+(meaning that the failures of proof in the recent cases were attributable to Department of Justice
+lawyers, not to the rules), that recordkeeping among Indian tribes may not be uniform, and that
+generally Indian Tribes do not allow open access to their records to non-members of the Tribe.
+At its Spring 2026 meeting, the Committee approved for release for public comment an
+amendment to Rule 902(1) that would add “a federally recognized Indian Tribe or Nation” to the
+list of entities whose public records are self-authenticating. That proposal was approved by the
+Standing Committee. As of this writing, three public comments have been received, all of which
+strongly support the proposed amendment.
+At the October 2026 meeting, Judge Dever and Professor Hartnett informed the
+Committee that both the Appellate Rules and Criminal Rules Committees are considering
+amendments that would apply to Indian tribes. They suggested that the Committee seek to
+coordinate with those Committees to ensure that the definition of “Indian Tribes” is consistent
+across rule sets. In discussions following the meeting, the Reporters to the Standing, Appellate,
+and Criminal Rules Committees proposed modifying the proposed amendment to Rule 902(1) to
+read “a federally recognized Indian tribe included on the most recent list of such tribes published
+by the Secretary of the Interior in the Federal Register” (i.e., to drop the reference to “Nation”
+and to move the reference to the Secretary of the Interior’s list from the Note to rule text) and
+making corresponding changes to the Committee Note.
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 343 of 386
+[[page 25]]
+Report to the Standing Committee
+Advisory Committee on Evidence Rules
+December 11, 2026
+
+Page 24
+
+The Committee added “Nation” to the proposed amendment at the suggestion of some
+tribes and to be consistent with the language of analogous evidence rules in Arizona and New
+Mexico. That said, dropping it from the rule text would likely be unproblematic. Among other
+things, 25 U.S.C. § 5130 explicitly defines the term “Indian tribe” to include “any Indian or
+Alaska Native tribe, band, nation, pueblo, village or community that the Secretary of the Interior
+acknowledges to exist as an Indian tribe.” So a reference to “tribe” alone would likely be
+understood to include a tribe that calls itself a Nation, such as the Navajo Nation.
+By contrast, changing the text of the Rule to explicitly reference the Secretary of the
+Interior’s list may not be necessary and may have some downsides. It may not be necessary
+because “federally recognized Indian tribe” appears to be a well-understood term of art and, thus,
+is unlikely to create ambiguity or result in litigation in the application of Rule 902(1). As for
+potential downsides, a tribe can be recognized by an act of Congress in between publication
+dates of the Secretary of the Interior’s list (as, for example, the Lumbee Tribe of North Carolina
+was in December 2025), which means that there could be rare cases in which tribal records might
+not be covered by the Rule even though they come from a “federally recognized tribe.”
+Additionally, there is a (perhaps remote) possibility that “federal recognition” of tribes could be
+documented in some new manner in the future, rendering any textual reference to the Secretary
+of the Interior’s list obsolete. (Of note, the text of Federal Rule of Criminal Procedure 6(i)
+currently references 25 U.S.C. § 479a-1, even though that statute has been reclassified as 25
+U.S.C. § 5131.)
+At its Spring 2027 meeting, the Committee will consider these risks and the potential
+benefits of consistency with the other Rule sets. In connection with that consideration, the
+Committee would welcome any input from the Standing Committee on these matters.
+
+C. Proposed Amendments to Rule 104 — Released for Public Comment
+At its last meeting, the Standing Committee unanimously approved for release for public
+comment proposed amendments to Rule 104(a) and (b), which govern the standard of proof that
+courts must employ in determining whether admissibility requirements have been met. The
+proposal would amend Rule 104(a) to make explicit what the Supreme Court has held: that the
+standard of proof for most preliminary facts is a preponderance of the evidence. In addition, Rule
+104(b) would be amended to eliminate the difficult and confusing concept of conditional
+relevance, providing instead that all questions of logical relevance are to be determined by the
+standard of whether a reasonable juror could find that the evidence is relevant.
+So far, the public comment on the proposed amendments has been sparse but positive.
+The Committee has tentatively agreed, however, that the text and Committee Note should clarify
+
+Committee on Rules of Practice and Procedure | January 5, 2027
+
+Page 344 of 386
